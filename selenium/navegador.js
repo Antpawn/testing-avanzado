@@ -4,6 +4,7 @@
  * Selenium Manager descarga el chromedriver adecuado. Variables opcionales: CHROME_BIN, CHROMEDRIVER, HEADLESS=0.
  */
 const path = require('path');
+const { pathToFileURL } = require('url');
 const { Builder } = require('selenium-webdriver');
 const chrome = require('selenium-webdriver/chrome');
 
@@ -20,7 +21,7 @@ async function crearNavegador() {
 /** URL de la página a probar: versión (v1 o v2) y defecto sembrado (0 = sin defecto). */
 function urlApp() {
   const archivo = process.env.VERSION_UI === 'v2' ? 'index_v2.html' : 'index.html';
-  const url = 'file:///' + path.resolve(__dirname, '..', 'web', archivo).replace(/\\/g, '/');
+  const url = pathToFileURL(path.resolve(__dirname, '..', 'web', archivo)).href; // admite rutas con espacios (Windows)
   return `${url}?defecto=${process.env.DEFECTO || 0}`;
 }
 

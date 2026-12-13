@@ -35,9 +35,11 @@ function correrJasmine(spec, env, helper) {
 async function correr(enfoque, env) {
   if (enfoque === 'jasmine') return correrJasmine('comparacion/jasmine/escenarios.spec.js', env, 'comparacion/jasmine/defecto.helper.js');
   if (enfoque === 'selenium') return correrJasmine('selenium/escenarios.spec.js', env);
-  const previo = { ...process.env };
+  const previo = Object.fromEntries(Object.keys(env).map((k) => [k, process.env[k]]));
   Object.assign(process.env, env);
-  try { return await codeless.ejecutar(); } finally { process.env = previo; }
+  try { return await codeless.ejecutar(); } finally {
+    for (const [k, v] of Object.entries(previo)) { if (v === undefined) delete process.env[k]; else process.env[k] = v; }
+  }
 }
 const porId = (r) => Object.fromEntries(r.map((x) => [x.id, x]));
 
@@ -77,7 +79,7 @@ async function localizadoresRotos() {
   const { By } = require('selenium-webdriver');
   const driver = await crearNavegador();
   try {
-    await driver.get('file:///' + path.join(RAIZ, 'web/index_v2.html').replace(/\\/g, '/'));
+    await driver.get(require('url').pathToFileURL(path.join(RAIZ, 'web/index_v2.html')).href);
     const sel = [];
     for (const [n, loc] of Object.entries(LOCALIZADORES)) if (!(await driver.findElements(loc)).length) sel.push(n);
     const objetos = JSON.parse(fs.readFileSync(path.join(RAIZ, 'codeless/objetos.json'), 'utf8'));
