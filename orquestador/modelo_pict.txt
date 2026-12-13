@@ -1,0 +1,10 @@
+tipoPasajero: Adulto, Estudiante, TerceraEdad, Discapacidad, Menor
+destino: Quito, Guayaquil, Cuenca, Loja, Manta
+metodoPago: TarjetaCredito, TarjetaDebito, Transferencia, BilleteraMovil, Efectivo
+canal: AppAndroid, AppIOS, WebChrome, WebFirefox, Taquilla
+clase: Normal, SemiCama, Ejecutivo
+boletos: 1, 3, 5
+
+IF [metodoPago] = "Efectivo" THEN [canal] = "Taquilla";
+IF [tipoPasajero] = "Menor" THEN [canal] = "Taquilla";
+IF [tipoPasajero] <> "Adulto" THEN [boletos] = 1;

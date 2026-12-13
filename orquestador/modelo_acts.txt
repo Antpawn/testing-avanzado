@@ -1,0 +1,15 @@
+[System]
+Name: VentaBoletos
+
+[Parameter]
+tipoPasajero (enum) : Adulto,Estudiante,TerceraEdad,Discapacidad,Menor
+destino (enum) : Quito,Guayaquil,Cuenca,Loja,Manta
+metodoPago (enum) : TarjetaCredito,TarjetaDebito,Transferencia,BilleteraMovil,Efectivo
+canal (enum) : AppAndroid,AppIOS,WebChrome,WebFirefox,Taquilla
+clase (enum) : Normal,SemiCama,Ejecutivo
+boletos (int) : 1,3,5
+
+[Constraint]
+metodoPago = "Efectivo" => canal = "Taquilla"
+tipoPasajero = "Menor" => canal = "Taquilla"
+tipoPasajero != "Adulto" => boletos = 1
