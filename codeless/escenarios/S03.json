@@ -1,0 +1,15 @@
+{
+  "id": "S03",
+  "nombre": "Estudiante, Cuenca, transferencia",
+  "pasos": [
+    {"accion": "abrir", "pagina": "Venta de boletos"},
+    {"accion": "seleccionar", "objeto": "Tipo de pasajero", "valor": "Estudiante"},
+    {"accion": "seleccionar", "objeto": "Destino", "valor": "Cuenca"},
+    {"accion": "seleccionar", "objeto": "Método de pago", "valor": "Transferencia"},
+    {"accion": "seleccionar", "objeto": "Canal", "valor": "WebFirefox"},
+    {"accion": "seleccionar", "objeto": "Clase", "valor": "Normal"},
+    {"accion": "seleccionar", "objeto": "Boletos", "valor": "1"},
+    {"accion": "pulsar", "objeto": "Calcular"},
+    {"accion": "verificar_texto", "objeto": "Total", "valor": "$7.20"}
+  ]
+}

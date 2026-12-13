@@ -1,0 +1,13 @@
+{
+  "Tipo de pasajero": { "tipo": "lista", "id": "tipoPasajero", "etiqueta": "Tipo de pasajero" },
+  "Destino": { "tipo": "lista", "id": "destino", "etiqueta": "Destino" },
+  "Método de pago": { "tipo": "lista", "id": "metodoPago", "etiqueta": "Método de pago" },
+  "Canal": { "tipo": "lista", "id": "canal", "etiqueta": "Canal de venta" },
+  "Clase": { "tipo": "lista", "id": "clase", "etiqueta": "Clase" },
+  "Boletos": { "tipo": "lista", "id": "boletos", "etiqueta": "Boletos" },
+  "Calcular": { "tipo": "boton", "id": "calcular", "texto": "Calcular", "clase": "btn-primario" },
+  "Comprar": { "tipo": "boton", "id": "comprar", "texto": "Comprar", "clase": "btn-secundario" },
+  "Total": { "tipo": "texto", "id": "total" },
+  "Errores": { "tipo": "texto", "id": "errores", "clase": "error" },
+  "Mensaje": { "tipo": "texto", "id": "mensaje" }
+}

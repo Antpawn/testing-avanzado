@@ -1,0 +1,15 @@
+{
+  "id": "S05",
+  "nombre": "Discapacidad, Guayaquil, Ejecutivo",
+  "pasos": [
+    {"accion": "abrir", "pagina": "Venta de boletos"},
+    {"accion": "seleccionar", "objeto": "Tipo de pasajero", "valor": "Discapacidad"},
+    {"accion": "seleccionar", "objeto": "Destino", "valor": "Guayaquil"},
+    {"accion": "seleccionar", "objeto": "Método de pago", "valor": "TarjetaDebito"},
+    {"accion": "seleccionar", "objeto": "Canal", "valor": "WebChrome"},
+    {"accion": "seleccionar", "objeto": "Clase", "valor": "Ejecutivo"},
+    {"accion": "seleccionar", "objeto": "Boletos", "valor": "1"},
+    {"accion": "pulsar", "objeto": "Calcular"},
+    {"accion": "verificar_texto", "objeto": "Total", "valor": "$6.00"}
+  ]
+}

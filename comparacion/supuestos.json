@@ -1,0 +1,24 @@
+{
+  "_nota": "Supuestos del modelo de esfuerzo y ROI. No son mediciones: se pueden cambiar y el análisis se recalcula.",
+  "tarifaHoraUSD": 10,
+  "minutosPorLinea": {
+    "jasmine": 3,
+    "selenium": 5
+  },
+  "minutosPorPasoSinCodigo": 2,
+  "minutosPorObjetoRepositorio": 5,
+  "minutosPorLocalizadorAReparar": 10,
+  "minutosManualesPorEscenario": 3,
+  "ejecucionesRegresionPorMes": 20,
+  "cambiosDeInterfazPorMes": 1,
+  "defectosNuevosPorMes": 4,
+  "horasAhorradasPorDefectoDetectado": 3,
+  "licenciaSinCodigoUSDMes": 200,
+  "rangoLicenciaSinCodigo": [
+    0,
+    100,
+    200,
+    400
+  ],
+  "_fuenteTasas": "Tasas de autoría supuestas (incluyen diseño, depuración y revisión), no medidas."
+}

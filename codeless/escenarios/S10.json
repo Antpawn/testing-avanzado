@@ -1,0 +1,15 @@
+{
+  "id": "S10",
+  "nombre": "Adulto, Guayaquil, crédito, 5 boletos",
+  "pasos": [
+    {"accion": "abrir", "pagina": "Venta de boletos"},
+    {"accion": "seleccionar", "objeto": "Tipo de pasajero", "valor": "Adulto"},
+    {"accion": "seleccionar", "objeto": "Destino", "valor": "Guayaquil"},
+    {"accion": "seleccionar", "objeto": "Método de pago", "valor": "TarjetaCredito"},
+    {"accion": "seleccionar", "objeto": "Canal", "valor": "WebFirefox"},
+    {"accion": "seleccionar", "objeto": "Clase", "valor": "SemiCama"},
+    {"accion": "seleccionar", "objeto": "Boletos", "valor": "5"},
+    {"accion": "pulsar", "objeto": "Calcular"},
+    {"accion": "verificar_texto", "objeto": "Total", "valor": "$50.50"}
+  ]
+}

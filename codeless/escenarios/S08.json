@@ -1,0 +1,16 @@
+{
+  "id": "S08",
+  "nombre": "Error: menor fuera de taquilla",
+  "pasos": [
+    {"accion": "abrir", "pagina": "Venta de boletos"},
+    {"accion": "seleccionar", "objeto": "Tipo de pasajero", "valor": "Menor"},
+    {"accion": "seleccionar", "objeto": "Destino", "valor": "Loja"},
+    {"accion": "seleccionar", "objeto": "Método de pago", "valor": "TarjetaDebito"},
+    {"accion": "seleccionar", "objeto": "Canal", "valor": "AppIOS"},
+    {"accion": "seleccionar", "objeto": "Clase", "valor": "Normal"},
+    {"accion": "seleccionar", "objeto": "Boletos", "valor": "1"},
+    {"accion": "pulsar", "objeto": "Calcular"},
+    {"accion": "verificar_visible", "objeto": "Errores"},
+    {"accion": "verificar_contiene", "objeto": "Errores", "valor": "menores"}
+  ]
+}

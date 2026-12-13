@@ -1,0 +1,16 @@
+{
+  "id": "S01",
+  "nombre": "Adulto, Quito, débito",
+  "pasos": [
+    {"accion": "abrir", "pagina": "Venta de boletos"},
+    {"accion": "seleccionar", "objeto": "Tipo de pasajero", "valor": "Adulto"},
+    {"accion": "seleccionar", "objeto": "Destino", "valor": "Quito"},
+    {"accion": "seleccionar", "objeto": "Método de pago", "valor": "TarjetaDebito"},
+    {"accion": "seleccionar", "objeto": "Canal", "valor": "WebChrome"},
+    {"accion": "seleccionar", "objeto": "Clase", "valor": "Normal"},
+    {"accion": "seleccionar", "objeto": "Boletos", "valor": "1"},
+    {"accion": "pulsar", "objeto": "Calcular"},
+    {"accion": "verificar_texto", "objeto": "Total", "valor": "$5.00"},
+    {"accion": "verificar_habilitado", "objeto": "Comprar"}
+  ]
+}
