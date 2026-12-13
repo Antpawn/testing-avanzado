@@ -1,0 +1,42 @@
+{
+  "name": "testing-avanzado",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Expansión y síntesis de testing avanzado: framework híbrido, búsqueda binaria extendida, métricas, orquestación combinatoria, pipeline, comparación de enfoques y modelo de confiabilidad",
+  "scripts": {
+    "test": "jasmine",
+    "test:hibrido": "node framework/cli.js pruebas/hibrido --json resultados/hibrido.json",
+    "test:propiedades": "jasmine spec/propiedades.spec.js",
+    "test:contratos": "jasmine spec/contratos.spec.js",
+    "cobertura": "nyc --all --include=src/** --reporter=text --reporter=html --report-dir=resultados/cobertura jasmine",
+    "mutacion": "stryker run",
+    "estatico": "eslint .",
+    "metricas": "node metricas/metricas.js --ejecuciones 30",
+    "combinatorias": "node orquestador/orquestar.js",
+    "sincodigo": "node codeless/ejecutor.js",
+    "selenium": "jasmine selenium/escenarios.spec.js",
+    "comparacion": "node comparacion/experimento.js",
+    "confiabilidad": "node confiabilidad/predecir.js",
+    "dashboard": "node dashboard/construir.js",
+    "pipeline": "node pipeline/pipeline.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/jasmine-runner": "^10.1.1",
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5",
+    "chart.js": "^4.6.3",
+    "eslint": "^10.1.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "fast-check": "^4.11.0",
+    "globals": "^17.15.0",
+    "jasmine": "^5.13.0",
+    "jstat": "^1.9.6",
+    "nyc": "^17.1.0",
+    "selenium-webdriver": "^4.55.0"
+  }
+}
