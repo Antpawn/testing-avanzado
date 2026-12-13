@@ -1,0 +1,3808 @@
+{
+  "resumen": {
+    "fecha": "2026-12-12T23:11:12.007Z",
+    "ejecuciones": 30,
+    "pruebas": 81,
+    "complejidad": {
+      "media": 1.2077922077922079,
+      "max": 6,
+      "distribucion": [
+        {
+          "cc": "1",
+          "n": 65
+        },
+        {
+          "cc": "2",
+          "n": 11
+        },
+        {
+          "cc": "3",
+          "n": 0
+        },
+        {
+          "cc": "4",
+          "n": 0
+        },
+        {
+          "cc": "5+",
+          "n": 1
+        }
+      ],
+      "correlacionTiempo": {
+        "r": 0.42014988750911975,
+        "n": 77,
+        "p": 0.00014229428068168737
+      }
+    },
+    "inestables": [
+      {
+        "id": "DEMO pruebas inestables depende del azar",
+        "tasaAprobacion": 0.7666666666666667,
+        "indiceInestabilidad": 0.4827586206896552,
+        "causa": "no determinismo (azar o datos variables)"
+      },
+      {
+        "id": "DEMO pruebas inestables depende del tiempo de respuesta",
+        "tasaAprobacion": 0.6333333333333333,
+        "indiceInestabilidad": 0.5517241379310345,
+        "causa": "temporización: el resultado depende del tiempo de ejecución"
+      },
+      {
+        "id": "DEMO pruebas inestables depende del orden (usa la caché de otra prueba)",
+        "tasaAprobacion": 0.6,
+        "indiceInestabilidad": 0.41379310344827586,
+        "causa": "dependencia de orden: solo aprueba si antes se ejecuta \"DEMO pruebas inestables prepara una caché compartida\""
+      }
+    ],
+    "tiempos": {
+      "suiteMedia": 76.35397066666668,
+      "suiteDesv": 8.224703640006958,
+      "suiteP95": 87.26229710000001,
+      "umbralAtipico": 8.904897917078783,
+      "atipicas": [
+        {
+          "id": "Propiedades de tarifas y reservas P10: el recargo por crédito es exactamente 0,50 frente a débito",
+          "media": 11.038544499999999
+        },
+        {
+          "id": "Propiedades de la búsqueda binaria P8: cualquier valor no numérico o no finito como objetivo lanza TypeError",
+          "media": 16.779308600000004
+        }
+      ],
+      "lentas": [
+        {
+          "id": "Propiedades de la búsqueda binaria P8: cualquier valor no numérico o no finito como objetivo lanza TypeError",
+          "media": 16.779308600000004,
+          "p95": 23.618698649999995,
+          "cv": 0.2551098339544527
+        },
+        {
+          "id": "Propiedades de tarifas y reservas P10: el recargo por crédito es exactamente 0,50 frente a débito",
+          "media": 11.038544499999999,
+          "p95": 17.29883544999999,
+          "cv": 0.30130061405372194
+        },
+        {
+          "id": "DEMO pruebas inestables depende del tiempo de respuesta",
+          "media": 8.472673033333333,
+          "p95": 11.0505649,
+          "cv": 0.20075329238824308
+        },
+        {
+          "id": "Contrato de busquedaBinaria (precondición → postcondición) toda entrada que cumple la precondición produce un resultado que cumple la postcondición",
+          "media": 5.772838566666667,
+          "p95": 9.53160805,
+          "cv": 0.5377761299672317
+        },
+        {
+          "id": "Propiedades de tarifas y reservas P11: los asientos asignados son libres, distintos y caben en el bus",
+          "media": 4.866401566666666,
+          "p95": 8.389684649999996,
+          "cv": 0.43350793927228104
+        },
+        {
+          "id": "Propiedades de tarifas y reservas P9: un pasajero con descuento nunca paga más que un adulto en las mismas condiciones",
+          "media": 4.377998733333333,
+          "p95": 9.238407349999992,
+          "cv": 0.5419489390634602
+        },
+        {
+          "id": "Propiedades de la búsqueda binaria P7: no modifica la lista de entrada",
+          "media": 4.1152136666666665,
+          "p95": 8.43052605,
+          "cv": 0.5573890178935768
+        },
+        {
+          "id": "Propiedades de la búsqueda binaria P1: si devuelve un índice, en esa posición está el valor buscado",
+          "media": 3.8838688000000006,
+          "p95": 7.516825249999999,
+          "cv": 0.5940391449293354
+        }
+      ]
+    },
+    "coberturaDefectos": {
+      "pearson": {
+        "r": 0.936792431884774,
+        "n": 400,
+        "p": 0
+      },
+      "spearman": {
+        "r": 0.965500411160753,
+        "n": 400,
+        "p": 0
+      },
+      "regresion": {
+        "pendiente": 1.1813236096720021,
+        "intercepto": -0.21257123519730203,
+        "r2": 0.8775800604365924
+      },
+      "porArchivo": [
+        {
+          "archivo": "spec/propiedades.spec.js",
+          "pruebas": 11,
+          "cobertura": 0.5424836601307189,
+          "deteccion": 0.3006535947712418,
+          "sentencias": 52.84,
+          "ramas": 50
+        },
+        {
+          "archivo": "spec/mutantes.spec.js",
+          "pruebas": 10,
+          "cobertura": 0.8529411764705882,
+          "deteccion": 0.7483660130718954,
+          "sentencias": 91.86,
+          "ramas": 84
+        },
+        {
+          "archivo": "spec/busqueda.spec.js",
+          "pruebas": 20,
+          "cobertura": 0.11437908496732026,
+          "deteccion": 0.10130718954248366,
+          "sentencias": 12.19,
+          "ramas": 10
+        },
+        {
+          "archivo": "spec/contratos.spec.js",
+          "pruebas": 7,
+          "cobertura": 0.35294117647058826,
+          "deteccion": 0.24183006535947713,
+          "sentencias": 44.71,
+          "ramas": 36
+        },
+        {
+          "archivo": "spec/modulos.spec.js",
+          "pruebas": 29,
+          "cobertura": 0.9019607843137255,
+          "deteccion": 0.826797385620915,
+          "sentencias": 97.56,
+          "ramas": 94
+        }
+      ],
+      "totalMutantes": 306
+    }
+  },
+  "porPrueba": [
+    {
+      "id": "Propiedades de tarifas y reservas P9: un pasajero con descuento nunca paga más que un adulto en las mismas condiciones",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 4.377998733333333,
+        "desv": 2.3726517687511723,
+        "cv": 0.5419489390634602,
+        "p95": 9.238407349999992,
+        "max": 10.725549
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Propiedades de tarifas y reservas P11: los asientos asignados son libres, distintos y caben en el bus",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 4.866401566666666,
+        "desv": 2.1096237148370665,
+        "cv": 0.43350793927228104,
+        "p95": 8.389684649999996,
+        "max": 10.367977
+      },
+      "cc": 6,
+      "expects": 1,
+      "lineas": 8
+    },
+    {
+      "id": "Propiedades de tarifas y reservas P10: el recargo por crédito es exactamente 0,50 frente a débito",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 11.038544499999999,
+        "desv": 3.3259202361093343,
+        "cv": 0.30130061405372194,
+        "p95": 17.29883544999999,
+        "max": 19.905536
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "DEMO pruebas inestables depende del azar",
+      "archivo": "spec_demo/inestables.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 0.7666666666666667,
+      "cambios": 14,
+      "indiceInestabilidad": 0.4827586206896552,
+      "inestable": true,
+      "causa": "no determinismo (azar o datos variables)",
+      "tiempo": {
+        "media": 0.17974373333333332,
+        "desv": 0.2198091811732721,
+        "cv": 1.2229031694008365,
+        "p95": 0.6537347999999998,
+        "max": 0.868323
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 5
+    },
+    {
+      "id": "DEMO pruebas inestables prepara una caché compartida",
+      "archivo": "spec_demo/inestables.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.057228533333333345,
+        "desv": 0.049232844988247246,
+        "cv": 0.8602849334174894,
+        "p95": 0.1538285999999999,
+        "max": 0.258334
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "DEMO pruebas inestables depende del tiempo de respuesta",
+      "archivo": "spec_demo/inestables.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 0.6333333333333333,
+      "cambios": 16,
+      "indiceInestabilidad": 0.5517241379310345,
+      "inestable": true,
+      "causa": "temporización: el resultado depende del tiempo de ejecución",
+      "tiempo": {
+        "media": 8.472673033333333,
+        "desv": 1.7009170067707489,
+        "cv": 0.20075329238824308,
+        "p95": 11.0505649,
+        "max": 11.431937
+      },
+      "cc": 3,
+      "expects": 1,
+      "lineas": 8
+    },
+    {
+      "id": "DEMO pruebas inestables depende del orden (usa la caché de otra prueba)",
+      "archivo": "spec_demo/inestables.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 0.6,
+      "cambios": 12,
+      "indiceInestabilidad": 0.41379310344827586,
+      "inestable": true,
+      "causa": "dependencia de orden: solo aprueba si antes se ejecuta \"DEMO pruebas inestables prepara una caché compartida\"",
+      "tiempo": {
+        "media": 0.20600433333333332,
+        "desv": 0.28456514990848186,
+        "cv": 1.3813551652237828,
+        "p95": 0.8671978999999987,
+        "max": 1.072272
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento no reintenta un error que no es temporal y lo traduce a error de pasarela",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.38241243333333325,
+        "desv": 0.5040707659255165,
+        "cv": 1.3181338314022302,
+        "p95": 1.5612017999999988,
+        "max": 2.120004
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 6
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento una respuesta desconocida no se reintenta",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.27435153333333334,
+        "desv": 0.37811153034883793,
+        "cv": 1.3782009007015013,
+        "p95": 1.0385894499999977,
+        "max": 1.734073
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 6
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento una venta rechazada no reserva asientos",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.22423666666666667,
+        "desv": 0.15323644396911215,
+        "cv": 0.6833692555593591,
+        "p95": 0.5226365,
+        "max": 0.563869
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento un rechazo devuelve el identificador de la pasarela o null",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.15236586666666668,
+        "desv": 0.061563226618142605,
+        "cv": 0.40404867550043533,
+        "p95": 0.2639022,
+        "max": 0.297445
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento acepta todos los canales y métodos electrónicos declarados",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.15494710000000006,
+        "desv": 0.10387743211621386,
+        "cv": 0.6704057844013461,
+        "p95": 0.37377824999999965,
+        "max": 0.484788
+      },
+      "cc": 2,
+      "expects": 3,
+      "lineas": 5
+    },
+    {
+      "id": "Mutantes sobrevivientes: comportamiento encuentra el único bloque contiguo al final de los asientos libres",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.1607391,
+        "desv": 0.22651313625427613,
+        "cv": 1.4091974899341613,
+        "p95": 0.28247254999999977,
+        "max": 1.307991
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P7: no modifica la lista de entrada",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 4.1152136666666665,
+        "desv": 2.2937749040855584,
+        "cv": 0.5573890178935768,
+        "p95": 8.43052605,
+        "max": 9.056549
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 7
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P8: cualquier valor no numérico o no finito como objetivo lanza TypeError",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 16.779308600000004,
+        "desv": 4.280566630816521,
+        "cv": 0.2551098339544527,
+        "p95": 23.618698649999995,
+        "max": 25.865955
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 7
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P4: con elementos únicos devuelve exactamente indexOf",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 2.7216291999999997,
+        "desv": 2.0325164782749656,
+        "cv": 0.7468013931783822,
+        "p95": 7.081305199999997,
+        "max": 7.919342
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P1: si devuelve un índice, en esa posición está el valor buscado",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 3.8838688000000006,
+        "desv": 2.3071701009697243,
+        "cv": 0.5940391449293354,
+        "p95": 7.516825249999999,
+        "max": 9.178637
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 6
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P6 (complejidad): lee como máximo ⌊log2 n⌋ + 1 posiciones",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 3.794684633333333,
+        "desv": 2.3279310793172563,
+        "cv": 0.6134715540965393,
+        "p95": 8.024690299999993,
+        "max": 12.488521
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 12
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P2: devuelve -1 si y solo si el valor no está en la lista (oráculo: búsqueda lineal)",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 3.6885617333333327,
+        "desv": 1.6455246913384851,
+        "cv": 0.4461155350791523,
+        "p95": 6.6575657,
+        "max": 8.042412
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P3: encuentra cualquier elemento elegido de la lista, incluso con duplicados",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 2.8940097000000002,
+        "desv": 1.8023524225477285,
+        "cv": 0.6227872776472478,
+        "p95": 5.751151899999998,
+        "max": 7.94853
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 7
+    },
+    {
+      "id": "Propiedades de la búsqueda binaria P5 (metamórfica): desplazar lista y valor por una constante no cambia el resultado",
+      "archivo": "spec/propiedades.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 2.8652709333333335,
+        "desv": 2.12366170653507,
+        "cv": 0.7411730883210031,
+        "p95": 5.514018749999996,
+        "max": 11.806634
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería funcionar en arreglos con una cantidad par de elementos",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.09284603333333331,
+        "desv": 0.20206281497567877,
+        "cv": 2.176321461685265,
+        "p95": 0.5107046999999983,
+        "max": 0.86918
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería rechazar Infinity como objetivo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.09672646666666666,
+        "desv": 0.1858335625511828,
+        "cv": 1.9212276531468064,
+        "p95": 0.3588922,
+        "max": 0.980889
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería lanzar un TypeError si el primer argumento no es un arreglo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.07569593333333335,
+        "desv": 0.06575476776783794,
+        "cv": 0.8686697537406842,
+        "p95": 0.22422079999999994,
+        "max": 0.265968
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería manejar arreglos con elementos duplicados devolviendo un índice válido",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.08338353333333332,
+        "desv": 0.047188134631299096,
+        "cv": 0.565916707351081,
+        "p95": 0.18650764999999989,
+        "max": 0.231646
+      },
+      "cc": 1,
+      "expects": 3,
+      "lineas": 7
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería retornar -1 al buscar en un arreglo vacío",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.029680799999999997,
+        "desv": 0.01853255769868726,
+        "cv": 0.6243954913171903,
+        "p95": 0.05687444999999999,
+        "max": 0.107275
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería encontrar números decimales o flotantes",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.0525544,
+        "desv": 0.04366605381252834,
+        "cv": 0.8308734152141084,
+        "p95": 0.12488824999999994,
+        "max": 0.214229
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería encontrar el elemento en un arreglo de un solo ítem",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.02914026666666667,
+        "desv": 0.024184677205053694,
+        "cv": 0.8299401471407385,
+        "p95": 0.06295039999999995,
+        "max": 0.139944
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería encontrar el último elemento del arreglo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.03876500000000001,
+        "desv": 0.03652982684950987,
+        "cv": 0.9423404320781597,
+        "p95": 0.1296313999999999,
+        "max": 0.15097
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería retornar -1 si el objetivo es menor que el valor mínimo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.030070666666666673,
+        "desv": 0.024810763422538924,
+        "cv": 0.8250819211148933,
+        "p95": 0.06641179999999998,
+        "max": 0.137365
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería retornar -1 si no encuentra el ítem en un arreglo unitario",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.0344114,
+        "desv": 0.038197791545296574,
+        "cv": 1.1100330572222161,
+        "p95": 0.09534299999999982,
+        "max": 0.204105
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería funcionar correctamente con números negativos",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.034970266666666666,
+        "desv": 0.028134906589910483,
+        "cv": 0.8045379481400527,
+        "p95": 0.10001459999999991,
+        "max": 0.134041
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería retornar -1 si el objetivo es mayor que el valor máximo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.036169233333333335,
+        "desv": 0.03770455068088102,
+        "cv": 1.0424481584499816,
+        "p95": 0.1300024999999998,
+        "max": 0.164484
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería ubicar el número cero de forma correcta",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.03352726666666666,
+        "desv": 0.024489487371513925,
+        "cv": 0.7304349506028107,
+        "p95": 0.07330149999999998,
+        "max": 0.127778
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería encontrar el primer elemento del arreglo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.07620723333333332,
+        "desv": 0.23509805551619392,
+        "cv": 3.084983475096992,
+        "p95": 0.16396044999999948,
+        "max": 1.300935
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería lanzar un TypeError si el objetivo no es un número",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.06456819999999999,
+        "desv": 0.07212879291044072,
+        "cv": 1.1170946829931876,
+        "p95": 0.1268420999999999,
+        "max": 0.418034
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería rendir bien con un volumen grande de datos (mil elementos)",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.10415946666666667,
+        "desv": 0.06966854513991695,
+        "cv": 0.6688642652412161,
+        "p95": 0.26564244999999975,
+        "max": 0.322
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria no debería alterar ni mutar el arreglo original",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.21499466666666667,
+        "desv": 0.2670213217270309,
+        "cv": 1.241990445004981,
+        "p95": 0.7368978999999997,
+        "max": 0.866873
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 6
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería retornar -1 si el número no existe en el arreglo",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.060033933333333324,
+        "desv": 0.14664786256455983,
+        "cv": 2.4427495321739126,
+        "p95": 0.1617129999999997,
+        "max": 0.810873
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería encontrar un elemento ubicado en el centro",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.03232043333333333,
+        "desv": 0.0248028900605851,
+        "cv": 0.7674058638008702,
+        "p95": 0.07986374999999998,
+        "max": 0.132384
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pruebas unitarias para el algoritmo de Búsqueda Binaria debería rechazar NaN como objetivo de búsqueda",
+      "archivo": "spec/busqueda.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.10869730000000001,
+        "desv": 0.18939127567955072,
+        "cv": 1.7423733218723068,
+        "p95": 0.3181453499999999,
+        "max": 1.012973
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Contrato de busquedaBinaria (precondición → postcondición) toda entrada que viola la precondición de tipos lanza el error declarado",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.20660599999999998,
+        "desv": 0.08488851112712079,
+        "cv": 0.41087147095012144,
+        "p95": 0.36244724999999967,
+        "max": 0.476297
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 5
+    },
+    {
+      "id": "Contrato de busquedaBinaria (precondición → postcondición) toda entrada que cumple la precondición produce un resultado que cumple la postcondición",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 5.772838566666667,
+        "desv": 3.1044947833075804,
+        "cv": 0.5377761299672317,
+        "p95": 9.53160805,
+        "max": 9.791079
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 7
+    },
+    {
+      "id": "Contrato de busquedaBinaria (precondición → postcondición) documenta el límite del contrato: una lista desordenada viola la precondición y el resultado no está garantizado",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.20357919999999996,
+        "desv": 0.08021337420405653,
+        "cv": 0.3940155684080522,
+        "p95": 0.316945,
+        "max": 0.35223
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Mutantes sobrevivientes: mensajes de error reservas informa la causa exacta",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.09817796666666666,
+        "desv": 0.07021583437711691,
+        "cv": 0.7151893317928794,
+        "p95": 0.25963769999999975,
+        "max": 0.336745
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Mutantes sobrevivientes: mensajes de error busqueda informa la causa exacta",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.14013586666666666,
+        "desv": 0.21108113356581604,
+        "cv": 1.5062605925712287,
+        "p95": 0.43596529999999967,
+        "max": 1.121173
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Mutantes sobrevivientes: mensajes de error pagos usa ErrorPago con mensaje y código",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.31428706666666667,
+        "desv": 0.28773100194499596,
+        "cv": 0.9155037940207825,
+        "p95": 0.6401258499999999,
+        "max": 1.588856
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 8
+    },
+    {
+      "id": "Mutantes sobrevivientes: mensajes de error tarifas devuelve un mensaje por cada campo inválido",
+      "archivo": "spec/mutantes.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.26839613333333323,
+        "desv": 0.2637793927626976,
+        "cv": 0.9827987813635828,
+        "p95": 0.7378416999999995,
+        "max": 1.208424
+      },
+      "cc": 1,
+      "expects": 7,
+      "lineas": 9
+    },
+    {
+      "id": "Reservas asigna los primeros asientos contiguos libres",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.07008933333333335,
+        "desv": 0.0643292046233378,
+        "cv": 0.917817327743705,
+        "p95": 0.19152774999999997,
+        "max": 0.293172
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Reservas salta huecos que no alcanzan",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.06486513333333332,
+        "desv": 0.059959589857200304,
+        "cv": 0.9243731844206027,
+        "p95": 0.20453004999999996,
+        "max": 0.259643
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Reservas ordena la lista de ocupados antes de buscar",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.05636213333333333,
+        "desv": 0.04144604328249818,
+        "cv": 0.7353526353834167,
+        "p95": 0.15244249999999993,
+        "max": 0.200004
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Reservas detecta asientos ocupados con búsqueda binaria",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.06879423333333333,
+        "desv": 0.03538195680216931,
+        "cv": 0.514315736767219,
+        "p95": 0.1485873499999998,
+        "max": 0.192862
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Reservas respeta la capacidad de cada clase",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.12224863333333333,
+        "desv": 0.07921320806466181,
+        "cv": 0.6479680459794791,
+        "p95": 0.26180474999999986,
+        "max": 0.403852
+      },
+      "cc": 1,
+      "expects": 4,
+      "lineas": 6
+    },
+    {
+      "id": "Reservas usa asientos sueltos si no hay bloque contiguo",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.08873003333333335,
+        "desv": 0.05352965013605549,
+        "cv": 0.6032867127972319,
+        "p95": 0.17261159999999987,
+        "max": 0.314052
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Reservas valida los parámetros",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.11799470000000002,
+        "desv": 0.04269200793991048,
+        "cv": 0.3618129283765328,
+        "p95": 0.20168819999999993,
+        "max": 0.237908
+      },
+      "cc": 1,
+      "expects": 4,
+      "lineas": 6
+    },
+    {
+      "id": "Venta (integración de módulos) no cobra si la compra es inválida",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.3507975333333333,
+        "desv": 0.23827985687215794,
+        "cv": 0.6792518026223996,
+        "p95": 0.74211215,
+        "max": 0.78797
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Venta (integración de módulos) vende y reserva asientos",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.22539280000000003,
+        "desv": 0.28150062023308897,
+        "cv": 1.248933507339582,
+        "p95": 0.4609153499999996,
+        "max": 1.614695
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Venta (integración de módulos) confirma ventas en efectivo en taquilla",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.10449126666666667,
+        "desv": 0.07237597801229896,
+        "cv": 0.6926509776475638,
+        "p95": 0.2607849999999997,
+        "max": 0.340883
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Tarifas no aplica recargo a otros métodos",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.07109039999999998,
+        "desv": 0.04286245016939813,
+        "cv": 0.6029288085226435,
+        "p95": 0.1273514499999999,
+        "max": 0.254918
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Tarifas aplica el descuento de tercera edad (50 %)",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.1052587333333333,
+        "desv": 0.18108389883029805,
+        "cv": 1.7203693517462504,
+        "p95": 0.21606919999999974,
+        "max": 1.017929
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Tarifas acepta efectivo solo en taquilla",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.09035223333333334,
+        "desv": 0.05721647297141362,
+        "cv": 0.6332601957975613,
+        "p95": 0.20313449999999988,
+        "max": 0.247483
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Tarifas las tarifas con descuento son de un boleto",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.08376839999999999,
+        "desv": 0.07041746599883121,
+        "cv": 0.8406208785034837,
+        "p95": 0.2382016999999998,
+        "max": 0.333233
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Tarifas redondea a dos decimales",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.05705546666666666,
+        "desv": 0.05370423280032278,
+        "cv": 0.9412635797736493,
+        "p95": 0.16848234999999984,
+        "max": 0.252239
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Tarifas suma 0,50 de recargo con tarjeta de crédito",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.06101856666666668,
+        "desv": 0.07342306443537759,
+        "cv": 1.2032905465720691,
+        "p95": 0.16135659999999985,
+        "max": 0.390848
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Tarifas valida los límites de boletos",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.20161593333333333,
+        "desv": 0.23812575746787784,
+        "cv": 1.181086006105393,
+        "p95": 0.506023599999999,
+        "max": 1.314794
+      },
+      "cc": 2,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Tarifas los menores compran solo en taquilla",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.09477703333333332,
+        "desv": 0.06292981139523803,
+        "cv": 0.6639774340046309,
+        "p95": 0.2229823999999999,
+        "max": 0.279339
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 4
+    },
+    {
+      "id": "Tarifas calcula la tarifa base de un adulto",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.0452317,
+        "desv": 0.04115748853397323,
+        "cv": 0.9099257497280278,
+        "p95": 0.14283509999999994,
+        "max": 0.177151
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Tarifas aplica el descuento de estudiante (20 %)",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.061051533333333345,
+        "desv": 0.05265222183656105,
+        "cv": 0.8624225954995567,
+        "p95": 0.1935598,
+        "max": 0.196062
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Tarifas reporta cada campo inválido",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.14371879999999998,
+        "desv": 0.12440195529215105,
+        "cv": 0.8655927776473994,
+        "p95": 0.39834115,
+        "max": 0.527528
+      },
+      "cc": 1,
+      "expects": 3,
+      "lineas": 5
+    },
+    {
+      "id": "Tarifas multiplica por boletos y clase",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.0430909,
+        "desv": 0.03183575689686915,
+        "cv": 0.7388046408143981,
+        "p95": 0.12347944999999998,
+        "max": 0.134236
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Pagos construye la clave de idempotencia",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.042913233333333335,
+        "desv": 0.03175765806279382,
+        "cv": 0.7400434690183483,
+        "p95": 0.12225934999999985,
+        "max": 0.151563
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Pagos rechaza datos inválidos",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.4669148666666667,
+        "desv": 0.5355754293259137,
+        "cv": 1.1470515667008396,
+        "p95": 0.9163450499999988,
+        "max": 3.133837
+      },
+      "cc": 2,
+      "expects": 1,
+      "lineas": 5
+    },
+    {
+      "id": "Pagos reintenta dos veces ante tiempo agotado y luego falla",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.4386742,
+        "desv": 0.313419071581584,
+        "cv": 0.7144688964648115,
+        "p95": 0.965854349999999,
+        "max": 1.622985
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Pagos rechaza respuestas desconocidas",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.18818279999999998,
+        "desv": 0.10035837519657516,
+        "cv": 0.5333025929924263,
+        "p95": 0.40251654999999986,
+        "max": 0.433254
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 3
+    },
+    {
+      "id": "Pagos aprueba un pago válido",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.12974183333333333,
+        "desv": 0.09212499302768265,
+        "cv": 0.7100639066121001,
+        "p95": 0.26384624999999995,
+        "max": 0.493971
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Pagos deja el efectivo pendiente de caja sin llamar a la pasarela",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.28675509999999993,
+        "desv": 0.21603644665216354,
+        "cv": 0.7533831016507242,
+        "p95": 0.79038,
+        "max": 0.80225
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Pagos informa un rechazo",
+      "archivo": "spec/modulos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.13671446666666665,
+        "desv": 0.11259209567764984,
+        "cv": 0.8235565585913356,
+        "p95": 0.3116327999999999,
+        "max": 0.579456
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 1
+    },
+    {
+      "id": "Pacto pagos → pasarela externa lado proveedor: la pasarela de pruebas (sandbox) cumple el pacto",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.45636380000000004,
+        "desv": 0.4469603626530256,
+        "cv": 0.9793948657913392,
+        "p95": 1.4886130499999999,
+        "max": 1.590301
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 4
+    },
+    {
+      "id": "Pacto pagos → pasarela externa lado consumidor: pagos interpreta aprobado, rechazado y tiempo agotado según el pacto",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.5335123333333331,
+        "desv": 0.6785994083160696,
+        "cv": 1.2719469933829768,
+        "p95": 1.0316610499999983,
+        "max": 3.928475
+      },
+      "cc": 1,
+      "expects": 3,
+      "lineas": 6
+    },
+    {
+      "id": "Pacto reservas → busqueda (consumidor-proveedor) lado proveedor: la búsqueda binaria real cumple todas las interacciones del pacto",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.35616186666666666,
+        "desv": 0.41406298608292996,
+        "cv": 1.1625696764175295,
+        "p95": 1.4678418999999996,
+        "max": 1.698388
+      },
+      "cc": 1,
+      "expects": 2,
+      "lineas": 5
+    },
+    {
+      "id": "Pacto reservas → busqueda (consumidor-proveedor) lado consumidor: reservas funciona con un doble generado desde el pacto",
+      "archivo": "spec/contratos.spec.js",
+      "ejecuciones": 30,
+      "tasaAprobacion": 1,
+      "cambios": 0,
+      "indiceInestabilidad": 0,
+      "inestable": false,
+      "causa": null,
+      "tiempo": {
+        "media": 0.2827526,
+        "desv": 0.3267277962428305,
+        "cv": 1.1555253470448388,
+        "p95": 1.020218149999998,
+        "max": 1.437343
+      },
+      "cc": 1,
+      "expects": 1,
+      "lineas": 5
+    }
+  ],
+  "muestrasCobertura": [
+    {
+      "tamano": 2,
+      "cobertura": 0.3562091503267974,
+      "deteccion": 0.17973856209150327
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.4019607843137255,
+      "deteccion": 0.3660130718954248
+    },
+    {
+      "tamano": 49,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8758169934640523
+    },
+    {
+      "tamano": 22,
+      "cobertura": 0.7320261437908496,
+      "deteccion": 0.6241830065359477
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.7418300653594772,
+      "deteccion": 0.5294117647058824
+    },
+    {
+      "tamano": 41,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.7156862745098039
+    },
+    {
+      "tamano": 67,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.934640522875817
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.4117647058823529,
+      "deteccion": 0.29411764705882354
+    },
+    {
+      "tamano": 13,
+      "cobertura": 0.6895424836601307,
+      "deteccion": 0.5849673202614379
+    },
+    {
+      "tamano": 31,
+      "cobertura": 0.8235294117647058,
+      "deteccion": 0.7189542483660131
+    },
+    {
+      "tamano": 33,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.7843137254901961
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.696078431372549,
+      "deteccion": 0.6078431372549019
+    },
+    {
+      "tamano": 65,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.9052287581699346
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.7875816993464052
+    },
+    {
+      "tamano": 36,
+      "cobertura": 0.8856209150326797,
+      "deteccion": 0.7908496732026143
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9803921568627451
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.8888888888888888
+    },
+    {
+      "tamano": 72,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9411764705882353
+    },
+    {
+      "tamano": 59,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8562091503267973
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.761437908496732,
+      "deteccion": 0.5588235294117647
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 38,
+      "cobertura": 0.6633986928104575,
+      "deteccion": 0.5490196078431373
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9444444444444444
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.8169934640522876
+    },
+    {
+      "tamano": 71,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.8300653594771242
+    },
+    {
+      "tamano": 74,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.3758169934640523,
+      "deteccion": 0.29411764705882354
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.8137254901960784,
+      "deteccion": 0.6470588235294118
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8594771241830066,
+      "deteccion": 0.6503267973856209
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.1503267973856209,
+      "deteccion": 0.10784313725490197
+    },
+    {
+      "tamano": 31,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.7483660130718954
+    },
+    {
+      "tamano": 52,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.8856209150326797
+    },
+    {
+      "tamano": 64,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.9477124183006536
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.7483660130718954
+    },
+    {
+      "tamano": 19,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.6078431372549019
+    },
+    {
+      "tamano": 42,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.7581699346405228
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8464052287581699,
+      "deteccion": 0.7320261437908496
+    },
+    {
+      "tamano": 64,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.8954248366013072
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.826797385620915
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.7091503267973857
+    },
+    {
+      "tamano": 46,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8823529411764706
+    },
+    {
+      "tamano": 15,
+      "cobertura": 0.3888888888888889,
+      "deteccion": 0.3235294117647059
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.7712418300653595
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8464052287581699,
+      "deteccion": 0.7222222222222222
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.7712418300653595
+    },
+    {
+      "tamano": 26,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.7418300653594772
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.5915032679738562,
+      "deteccion": 0.4477124183006536
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.5424836601307189,
+      "deteccion": 0.4117647058823529
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.5784313725490197,
+      "deteccion": 0.5261437908496732
+    },
+    {
+      "tamano": 54,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.8169934640522876
+    },
+    {
+      "tamano": 48,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8758169934640523
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.803921568627451
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.7875816993464052
+    },
+    {
+      "tamano": 62,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8921568627450981
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.8594771241830066
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.7222222222222222,
+      "deteccion": 0.5751633986928104
+    },
+    {
+      "tamano": 72,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9575163398692811
+    },
+    {
+      "tamano": 13,
+      "cobertura": 0.7810457516339869,
+      "deteccion": 0.5032679738562091
+    },
+    {
+      "tamano": 32,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.7287581699346405
+    },
+    {
+      "tamano": 63,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.9150326797385621
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.738562091503268,
+      "deteccion": 0.5849673202614379
+    },
+    {
+      "tamano": 38,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.7320261437908496
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9281045751633987
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.6143790849673203,
+      "deteccion": 0.4477124183006536
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 72,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9705882352941176
+    },
+    {
+      "tamano": 15,
+      "cobertura": 0.803921568627451,
+      "deteccion": 0.630718954248366
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 49,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.6535947712418301
+    },
+    {
+      "tamano": 62,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9183006535947712
+    },
+    {
+      "tamano": 62,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 35,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.7287581699346405
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.4803921568627451,
+      "deteccion": 0.29411764705882354
+    },
+    {
+      "tamano": 6,
+      "cobertura": 0.6699346405228758,
+      "deteccion": 0.45098039215686275
+    },
+    {
+      "tamano": 59,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8986928104575164
+    },
+    {
+      "tamano": 42,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.803921568627451
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.6666666666666666
+    },
+    {
+      "tamano": 34,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.7516339869281046
+    },
+    {
+      "tamano": 68,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9575163398692811
+    },
+    {
+      "tamano": 6,
+      "cobertura": 0.7483660130718954,
+      "deteccion": 0.4738562091503268
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9411764705882353
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.7843137254901961,
+      "deteccion": 0.6111111111111112
+    },
+    {
+      "tamano": 76,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 34,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.7254901960784313
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.8071895424836601,
+      "deteccion": 0.7222222222222222
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.7941176470588235,
+      "deteccion": 0.5784313725490197
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9738562091503268
+    },
+    {
+      "tamano": 68,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8562091503267973
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.8496732026143791
+    },
+    {
+      "tamano": 74,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9705882352941176
+    },
+    {
+      "tamano": 71,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.7058823529411765,
+      "deteccion": 0.47058823529411764
+    },
+    {
+      "tamano": 39,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.8137254901960784
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9803921568627451
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9281045751633987
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.6339869281045751
+    },
+    {
+      "tamano": 24,
+      "cobertura": 0.8594771241830066,
+      "deteccion": 0.7026143790849673
+    },
+    {
+      "tamano": 53,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9150326797385621
+    },
+    {
+      "tamano": 40,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.8921568627450981
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.7745098039215687
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.7908496732026143,
+      "deteccion": 0.6013071895424836
+    },
+    {
+      "tamano": 19,
+      "cobertura": 0.7483660130718954,
+      "deteccion": 0.5784313725490197
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.21241830065359477,
+      "deteccion": 0.1437908496732026
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 52,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 9,
+      "cobertura": 0.5196078431372549,
+      "deteccion": 0.4150326797385621
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.7745098039215687
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8758169934640523
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 15,
+      "cobertura": 0.6568627450980392,
+      "deteccion": 0.5130718954248366
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.6633986928104575,
+      "deteccion": 0.45098039215686275
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9738562091503268
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.3888888888888889,
+      "deteccion": 0.3464052287581699
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8169934640522876
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.803921568627451,
+      "deteccion": 0.6405228758169934
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.33986928104575165,
+      "deteccion": 0.2777777777777778
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.696078431372549
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.7745098039215687,
+      "deteccion": 0.630718954248366
+    },
+    {
+      "tamano": 24,
+      "cobertura": 0.7777777777777778,
+      "deteccion": 0.6241830065359477
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 24,
+      "cobertura": 0.7124183006535948,
+      "deteccion": 0.5359477124183006
+    },
+    {
+      "tamano": 7,
+      "cobertura": 0.3660130718954248,
+      "deteccion": 0.33986928104575165
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9803921568627451
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.3954248366013072,
+      "deteccion": 0.2908496732026144
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.7320261437908496
+    },
+    {
+      "tamano": 9,
+      "cobertura": 0.7254901960784313,
+      "deteccion": 0.48366013071895425
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9313725490196079
+    },
+    {
+      "tamano": 12,
+      "cobertura": 0.8366013071895425,
+      "deteccion": 0.6928104575163399
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.8856209150326797
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8856209150326797
+    },
+    {
+      "tamano": 46,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8594771241830066,
+      "deteccion": 0.7549019607843137
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 71,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9738562091503268
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8431372549019608
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.24183006535947713,
+      "deteccion": 0.16339869281045752
+    },
+    {
+      "tamano": 63,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.934640522875817
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9705882352941176
+    },
+    {
+      "tamano": 32,
+      "cobertura": 0.8562091503267973,
+      "deteccion": 0.7483660130718954
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.8235294117647058,
+      "deteccion": 0.6830065359477124
+    },
+    {
+      "tamano": 52,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9183006535947712
+    },
+    {
+      "tamano": 65,
+      "cobertura": 0.8856209150326797,
+      "deteccion": 0.869281045751634
+    },
+    {
+      "tamano": 72,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9705882352941176
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8333333333333334
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 38,
+      "cobertura": 0.8137254901960784,
+      "deteccion": 0.7026143790849673
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8496732026143791,
+      "deteccion": 0.6601307189542484
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.477124183006536,
+      "deteccion": 0.3431372549019608
+    },
+    {
+      "tamano": 32,
+      "cobertura": 0.8562091503267973,
+      "deteccion": 0.738562091503268
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.8235294117647058,
+      "deteccion": 0.7124183006535948
+    },
+    {
+      "tamano": 54,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 74,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9803921568627451
+    },
+    {
+      "tamano": 57,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 16,
+      "cobertura": 0.803921568627451,
+      "deteccion": 0.6111111111111112
+    },
+    {
+      "tamano": 7,
+      "cobertura": 0.4411764705882353,
+      "deteccion": 0.32679738562091504
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8594771241830066
+    },
+    {
+      "tamano": 59,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8594771241830066
+    },
+    {
+      "tamano": 43,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.8856209150326797,
+      "deteccion": 0.8823529411764706
+    },
+    {
+      "tamano": 74,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.738562091503268
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.7516339869281046,
+      "deteccion": 0.6078431372549019
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.803921568627451
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.2679738562091503,
+      "deteccion": 0.17647058823529413
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9379084967320261
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 24,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.7254901960784313
+    },
+    {
+      "tamano": 52,
+      "cobertura": 0.8856209150326797,
+      "deteccion": 0.869281045751634
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.3300653594771242,
+      "deteccion": 0.19607843137254902
+    },
+    {
+      "tamano": 6,
+      "cobertura": 0.4803921568627451,
+      "deteccion": 0.3790849673202614
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.8006535947712419,
+      "deteccion": 0.6699346405228758
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.8496732026143791,
+      "deteccion": 0.6666666666666666
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 65,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.3562091503267974,
+      "deteccion": 0.28104575163398693
+    },
+    {
+      "tamano": 38,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.7973856209150327
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8790849673202614
+    },
+    {
+      "tamano": 57,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9150326797385621
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9379084967320261
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9575163398692811
+    },
+    {
+      "tamano": 43,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.7091503267973857
+    },
+    {
+      "tamano": 12,
+      "cobertura": 0.5522875816993464,
+      "deteccion": 0.37254901960784315
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.7549019607843137
+    },
+    {
+      "tamano": 1,
+      "cobertura": 0.0915032679738562,
+      "deteccion": 0.06862745098039216
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.5915032679738562,
+      "deteccion": 0.4411764705882353
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.10784313725490197,
+      "deteccion": 0.0915032679738562
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8333333333333334
+    },
+    {
+      "tamano": 72,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9379084967320261
+    },
+    {
+      "tamano": 57,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9052287581699346
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.7647058823529411,
+      "deteccion": 0.6568627450980392
+    },
+    {
+      "tamano": 42,
+      "cobertura": 0.7875816993464052,
+      "deteccion": 0.7647058823529411
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.3660130718954248,
+      "deteccion": 0.16993464052287582
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.6633986928104575,
+      "deteccion": 0.5424836601307189
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.7810457516339869,
+      "deteccion": 0.5686274509803921
+    },
+    {
+      "tamano": 76,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.7450980392156863,
+      "deteccion": 0.6013071895424836
+    },
+    {
+      "tamano": 35,
+      "cobertura": 0.7843137254901961,
+      "deteccion": 0.6176470588235294
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.7156862745098039
+    },
+    {
+      "tamano": 22,
+      "cobertura": 0.6209150326797386,
+      "deteccion": 0.47058823529411764
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.7254901960784313,
+      "deteccion": 0.545751633986928
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.8594771241830066
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8431372549019608,
+      "deteccion": 0.6633986928104575
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9379084967320261
+    },
+    {
+      "tamano": 36,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.7843137254901961
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.869281045751634
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8529411764705882
+    },
+    {
+      "tamano": 16,
+      "cobertura": 0.7679738562091504,
+      "deteccion": 0.5490196078431373
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.7287581699346405
+    },
+    {
+      "tamano": 67,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9738562091503268
+    },
+    {
+      "tamano": 32,
+      "cobertura": 0.8366013071895425,
+      "deteccion": 0.7058823529411765
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 19,
+      "cobertura": 0.7777777777777778,
+      "deteccion": 0.5751633986928104
+    },
+    {
+      "tamano": 7,
+      "cobertura": 0.7189542483660131,
+      "deteccion": 0.4477124183006536
+    },
+    {
+      "tamano": 19,
+      "cobertura": 0.5522875816993464,
+      "deteccion": 0.4477124183006536
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.7418300653594772,
+      "deteccion": 0.5588235294117647
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.7745098039215687
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.2777777777777778,
+      "deteccion": 0.1830065359477124
+    },
+    {
+      "tamano": 57,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8562091503267973
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.8006535947712419,
+      "deteccion": 0.6241830065359477
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 13,
+      "cobertura": 0.6470588235294118,
+      "deteccion": 0.5522875816993464
+    },
+    {
+      "tamano": 10,
+      "cobertura": 0.6633986928104575,
+      "deteccion": 0.43790849673202614
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.8169934640522876,
+      "deteccion": 0.6274509803921569
+    },
+    {
+      "tamano": 33,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.8398692810457516
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.7875816993464052
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.8921568627450981,
+      "deteccion": 0.9183006535947712
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.5326797385620915,
+      "deteccion": 0.4150326797385621
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.6111111111111112,
+      "deteccion": 0.43790849673202614
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.6764705882352942
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.8202614379084967,
+      "deteccion": 0.6045751633986928
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.6895424836601307
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.3333333333333333,
+      "deteccion": 0.2679738562091503
+    },
+    {
+      "tamano": 38,
+      "cobertura": 0.8529411764705882,
+      "deteccion": 0.7875816993464052
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.20588235294117646,
+      "deteccion": 0.11437908496732026
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.5915032679738562,
+      "deteccion": 0.45098039215686275
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.6797385620915033,
+      "deteccion": 0.5718954248366013
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.5294117647058824,
+      "deteccion": 0.3627450980392157
+    },
+    {
+      "tamano": 64,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9444444444444444
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.7908496732026143
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 70,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8594771241830066
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.8496732026143791
+    },
+    {
+      "tamano": 6,
+      "cobertura": 0.3431372549019608,
+      "deteccion": 0.26143790849673204
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8660130718954249
+    },
+    {
+      "tamano": 76,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.8137254901960784,
+      "deteccion": 0.7124183006535948
+    },
+    {
+      "tamano": 16,
+      "cobertura": 0.5588235294117647,
+      "deteccion": 0.4444444444444444
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.8496732026143791,
+      "deteccion": 0.6797385620915033
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8660130718954249,
+      "deteccion": 0.8366013071895425
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.3464052287581699,
+      "deteccion": 0.23202614379084968
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8333333333333334,
+      "deteccion": 0.7843137254901961
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8986928104575164
+    },
+    {
+      "tamano": 26,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.7091503267973857
+    },
+    {
+      "tamano": 64,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9444444444444444
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.7320261437908496
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 44,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.826797385620915
+    },
+    {
+      "tamano": 48,
+      "cobertura": 0.8202614379084967,
+      "deteccion": 0.7287581699346405
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.8627450980392157,
+      "deteccion": 0.6830065359477124
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.6764705882352942,
+      "deteccion": 0.46405228758169936
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.8006535947712419,
+      "deteccion": 0.6143790849673203
+    },
+    {
+      "tamano": 77,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8823529411764706
+    },
+    {
+      "tamano": 42,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.8333333333333334
+    },
+    {
+      "tamano": 59,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.9052287581699346
+    },
+    {
+      "tamano": 31,
+      "cobertura": 0.7058823529411765,
+      "deteccion": 0.6111111111111112
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9673202614379085
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9281045751633987
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.8071895424836601,
+      "deteccion": 0.5882352941176471
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.8431372549019608
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9313725490196079
+    },
+    {
+      "tamano": 51,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9052287581699346
+    },
+    {
+      "tamano": 14,
+      "cobertura": 0.7483660130718954,
+      "deteccion": 0.5392156862745098
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.8496732026143791,
+      "deteccion": 0.7156862745098039
+    },
+    {
+      "tamano": 42,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.7777777777777778
+    },
+    {
+      "tamano": 12,
+      "cobertura": 0.5163398692810458,
+      "deteccion": 0.39215686274509803
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.7058823529411765,
+      "deteccion": 0.5555555555555556
+    },
+    {
+      "tamano": 41,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.8006535947712419
+    },
+    {
+      "tamano": 7,
+      "cobertura": 0.6830065359477124,
+      "deteccion": 0.5098039215686274
+    },
+    {
+      "tamano": 4,
+      "cobertura": 0.5326797385620915,
+      "deteccion": 0.3758169934640523
+    },
+    {
+      "tamano": 67,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9411764705882353
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.5326797385620915,
+      "deteccion": 0.4019607843137255
+    },
+    {
+      "tamano": 22,
+      "cobertura": 0.7450980392156863,
+      "deteccion": 0.5751633986928104
+    },
+    {
+      "tamano": 41,
+      "cobertura": 0.8660130718954249,
+      "deteccion": 0.6797385620915033
+    },
+    {
+      "tamano": 21,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.7549019607843137
+    },
+    {
+      "tamano": 45,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.7777777777777778
+    },
+    {
+      "tamano": 41,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.7679738562091504
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9477124183006536
+    },
+    {
+      "tamano": 29,
+      "cobertura": 0.7843137254901961,
+      "deteccion": 0.7091503267973857
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.8006535947712419,
+      "deteccion": 0.6568627450980392
+    },
+    {
+      "tamano": 61,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9117647058823529
+    },
+    {
+      "tamano": 76,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 64,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.8366013071895425,
+      "deteccion": 0.7352941176470589
+    },
+    {
+      "tamano": 63,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8986928104575164
+    },
+    {
+      "tamano": 2,
+      "cobertura": 0.27124183006535946,
+      "deteccion": 0.16666666666666666
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.6405228758169934
+    },
+    {
+      "tamano": 67,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.3235294117647059,
+      "deteccion": 0.1895424836601307
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.7973856209150327
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.8496732026143791
+    },
+    {
+      "tamano": 59,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.8627450980392157
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8725490196078431
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.7352941176470589,
+      "deteccion": 0.6045751633986928
+    },
+    {
+      "tamano": 43,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.869281045751634
+    },
+    {
+      "tamano": 71,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9673202614379085
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.7745098039215687,
+      "deteccion": 0.6111111111111112
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.7712418300653595
+    },
+    {
+      "tamano": 20,
+      "cobertura": 0.7124183006535948,
+      "deteccion": 0.5261437908496732
+    },
+    {
+      "tamano": 22,
+      "cobertura": 0.6045751633986928,
+      "deteccion": 0.4869281045751634
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9477124183006536
+    },
+    {
+      "tamano": 1,
+      "cobertura": 0.27124183006535946,
+      "deteccion": 0.16666666666666666
+    },
+    {
+      "tamano": 22,
+      "cobertura": 0.7810457516339869,
+      "deteccion": 0.6209150326797386
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.7973856209150327,
+      "deteccion": 0.6993464052287581
+    },
+    {
+      "tamano": 40,
+      "cobertura": 0.8790849673202614,
+      "deteccion": 0.8300653594771242
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.3660130718954248,
+      "deteccion": 0.3104575163398693
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.8758169934640523
+    },
+    {
+      "tamano": 28,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.7254901960784313
+    },
+    {
+      "tamano": 12,
+      "cobertura": 0.6045751633986928,
+      "deteccion": 0.43790849673202614
+    },
+    {
+      "tamano": 24,
+      "cobertura": 0.8562091503267973,
+      "deteccion": 0.7156862745098039
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.8758169934640523,
+      "deteccion": 0.7908496732026143
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9771241830065359
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8398692810457516
+    },
+    {
+      "tamano": 18,
+      "cobertura": 0.6895424836601307,
+      "deteccion": 0.5228758169934641
+    },
+    {
+      "tamano": 35,
+      "cobertura": 0.8725490196078431,
+      "deteccion": 0.803921568627451
+    },
+    {
+      "tamano": 30,
+      "cobertura": 0.8986928104575164,
+      "deteccion": 0.8104575163398693
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9084967320261438
+    },
+    {
+      "tamano": 4,
+      "cobertura": 0.20261437908496732,
+      "deteccion": 0.17647058823529413
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.954248366013072
+    },
+    {
+      "tamano": 3,
+      "cobertura": 0.10130718954248366,
+      "deteccion": 0.08496732026143791
+    },
+    {
+      "tamano": 43,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.7875816993464052
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9183006535947712
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9313725490196079
+    },
+    {
+      "tamano": 62,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9281045751633987
+    },
+    {
+      "tamano": 52,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.8006535947712419
+    },
+    {
+      "tamano": 35,
+      "cobertura": 0.8954248366013072,
+      "deteccion": 0.8169934640522876
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9084967320261438,
+      "deteccion": 0.8954248366013072
+    },
+    {
+      "tamano": 75,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9607843137254902
+    },
+    {
+      "tamano": 73,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9836601307189542
+    },
+    {
+      "tamano": 27,
+      "cobertura": 0.7973856209150327,
+      "deteccion": 0.6993464052287581
+    },
+    {
+      "tamano": 66,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9640522875816994
+    },
+    {
+      "tamano": 16,
+      "cobertura": 0.8202614379084967,
+      "deteccion": 0.630718954248366
+    },
+    {
+      "tamano": 11,
+      "cobertura": 0.5261437908496732,
+      "deteccion": 0.38562091503267976
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.3888888888888889,
+      "deteccion": 0.3006535947712418
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9509803921568627
+    },
+    {
+      "tamano": 32,
+      "cobertura": 0.8300653594771242,
+      "deteccion": 0.7254901960784313
+    },
+    {
+      "tamano": 26,
+      "cobertura": 0.8888888888888888,
+      "deteccion": 0.8300653594771242
+    },
+    {
+      "tamano": 50,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8431372549019608
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.7156862745098039,
+      "deteccion": 0.5359477124183006
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9411764705882353
+    },
+    {
+      "tamano": 23,
+      "cobertura": 0.761437908496732,
+      "deteccion": 0.545751633986928
+    },
+    {
+      "tamano": 60,
+      "cobertura": 0.9117647058823529,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 8,
+      "cobertura": 0.5980392156862745,
+      "deteccion": 0.4117647058823529
+    },
+    {
+      "tamano": 55,
+      "cobertura": 0.9052287581699346,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 17,
+      "cobertura": 0.761437908496732,
+      "deteccion": 0.5849673202614379
+    },
+    {
+      "tamano": 12,
+      "cobertura": 0.5522875816993464,
+      "deteccion": 0.41830065359477125
+    },
+    {
+      "tamano": 5,
+      "cobertura": 0.5392156862745098,
+      "deteccion": 0.3464052287581699
+    },
+    {
+      "tamano": 6,
+      "cobertura": 0.4803921568627451,
+      "deteccion": 0.3235294117647059
+    },
+    {
+      "tamano": 56,
+      "cobertura": 0.869281045751634,
+      "deteccion": 0.9019607843137255
+    },
+    {
+      "tamano": 58,
+      "cobertura": 0.9150326797385621,
+      "deteccion": 0.9705882352941176
+    },
+    {
+      "tamano": 37,
+      "cobertura": 0.9019607843137255,
+      "deteccion": 0.8300653594771242
+    },
+    {
+      "tamano": 31,
+      "cobertura": 0.8660130718954249,
+      "deteccion": 0.7712418300653595
+    },
+    {
+      "tamano": 69,
+      "cobertura": 0.9183006535947712,
+      "deteccion": 0.9640522875816994
+    },
+    {
+      "tamano": 25,
+      "cobertura": 0.8104575163398693,
+      "deteccion": 0.7320261437908496
+    },
+    {
+      "tamano": 47,
+      "cobertura": 0.8823529411764706,
+      "deteccion": 0.8006535947712419
+    }
+  ]
+}

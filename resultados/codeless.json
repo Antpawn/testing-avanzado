@@ -1,0 +1,74 @@
+[
+  {
+    "id": "S01",
+    "estado": "aprobado",
+    "duracionMs": 322,
+    "reparaciones": []
+  },
+  {
+    "id": "S02",
+    "estado": "aprobado",
+    "duracionMs": 244,
+    "reparaciones": []
+  },
+  {
+    "id": "S03",
+    "estado": "aprobado",
+    "duracionMs": 237,
+    "reparaciones": []
+  },
+  {
+    "id": "S04",
+    "estado": "aprobado",
+    "duracionMs": 218,
+    "reparaciones": []
+  },
+  {
+    "id": "S05",
+    "estado": "aprobado",
+    "duracionMs": 217,
+    "reparaciones": []
+  },
+  {
+    "id": "S06",
+    "estado": "aprobado",
+    "duracionMs": 226,
+    "reparaciones": []
+  },
+  {
+    "id": "S07",
+    "estado": "aprobado",
+    "duracionMs": 180,
+    "reparaciones": []
+  },
+  {
+    "id": "S08",
+    "estado": "aprobado",
+    "duracionMs": 175,
+    "reparaciones": []
+  },
+  {
+    "id": "S09",
+    "estado": "aprobado",
+    "duracionMs": 162,
+    "reparaciones": []
+  },
+  {
+    "id": "S10",
+    "estado": "aprobado",
+    "duracionMs": 163,
+    "reparaciones": []
+  },
+  {
+    "id": "S11",
+    "estado": "aprobado",
+    "duracionMs": 218,
+    "reparaciones": []
+  },
+  {
+    "id": "S12",
+    "estado": "aprobado",
+    "duracionMs": 206,
+    "reparaciones": []
+  }
+]

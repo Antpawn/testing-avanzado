@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard de calidad – Testing avanzado</title>
+<script src="vendor/chart.umd.js"></script>
+<script src="datos.js"></script>
+<style>
+  :root {
+    --surface-1: #ffffff; --surface-2: #f5f6f8; --borde: #e2e4e8;
+    --text-primary: #191919; --text-secondary: #666666;
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #6a4ce2;
+    --ok: #0a7d2c; --mal: #c62828; --aviso: #a86b00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--surface-2); color: var(--text-primary); }
+  header { background: #0f4761; color: #fff; padding: 16px 24px; }
+  header h1 { margin: 0; font-size: 20px; }
+  header p { margin: 4px 0 0; opacity: .8; font-size: 13px; }
+  nav { display: flex; gap: 4px; padding: 0 24px; background: #0f4761; flex-wrap: wrap; }
+  nav button { background: transparent; border: 0; color: #cfe0ea; padding: 10px 14px; font-size: 14px; cursor: pointer; border-bottom: 3px solid transparent; }
+  nav button[aria-selected="true"] { color: #fff; border-bottom-color: #fff; }
+  main { padding: 20px 24px; max-width: 1280px; margin: auto; }
+  section { display: none; } section.activa { display: block; }
+  .rejilla { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin-bottom: 16px; }
+  .tarjeta, .panel { background: var(--surface-1); border: 1px solid var(--borde); border-radius: 8px; padding: 14px 16px; }
+  .tarjeta .valor { font-size: 26px; font-weight: 600; }
+  .tarjeta .etiqueta { color: var(--text-secondary); font-size: 13px; }
+  .dos { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); margin-bottom: 14px; }
+  .panel h3 { margin: 0 0 4px; font-size: 15px; } .panel .nota { color: var(--text-secondary); font-size: 12px; margin: 0 0 10px; }
+  .lienzo { position: relative; height: 280px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  th { background: var(--surface-2); position: sticky; top: 0; cursor: pointer; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .estado { font-weight: 600; } .estado.aprobada { color: var(--ok); } .estado.fallida { color: var(--mal); } .estado.omitida { color: var(--aviso); }
+  .scroll { max-height: 420px; overflow: auto; }
+  .si { color: var(--ok); font-weight: 600; } .no { color: var(--mal); }
+  input[type=search] { padding: 6px 8px; border: 1px solid var(--borde); border-radius: 6px; width: 260px; margin-bottom: 8px; }
+  footer { color: var(--text-secondary); font-size: 12px; text-align: center; padding: 16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dashboard de calidad: framework híbrido, pipeline y confiabilidad</h1>
+  <p id="fecha"></p>
+</header>
+<nav role="tablist" id="pestanas"></nav>
+<main>
+  <section id="resumen">
+    <div class="rejilla" id="kpis"></div>
+    <div class="panel"><h3>Etapas del pipeline</h3><p class="nota">Cada etapa tiene una puerta de calidad; se aprueba solo si la cumple.</p><div id="tablaPipeline"></div></div>
+  </section>
+
+  <section id="calidad">
+    <div class="dos">
+      <div class="panel"><h3>Mutantes por módulo</h3><p class="nota">Eliminados, por tiempo agotado y sobrevivientes (Stryker).</p><div class="lienzo"><canvas id="gMutacion"></canvas></div></div>
+      <div class="panel"><h3>Cobertura de código (Istanbul)</h3><p class="nota">Porcentaje sobre todo el código de src/.</p><div class="lienzo"><canvas id="gCobertura"></canvas></div></div>
+    </div>
+    <div class="panel"><h3>Análisis estático en código de producción</h3><div id="tablaEstatico"></div></div>
+  </section>
+
+  <section id="metricas">
+    <div class="rejilla" id="kpisMetricas"></div>
+    <div class="dos">
+      <div class="panel"><h3>Cobertura frente a defectos detectados</h3><p class="nota">Cada punto es un subconjunto aleatorio de pruebas; eje X: mutantes cubiertos, eje Y: mutantes eliminados.</p><div class="lienzo"><canvas id="gCobDef"></canvas></div></div>
+      <div class="panel"><h3>Pruebas más lentas</h3><p class="nota">Tiempo medio en ms de 30 ejecuciones con orden aleatorio.</p><div class="lienzo"><canvas id="gLentas"></canvas></div></div>
+    </div>
+    <div class="panel"><h3>Métricas por prueba</h3><input type="search" id="filtroPruebas" placeholder="Filtrar por nombre o archivo"><div class="scroll" id="tablaPruebas"></div></div>
+  </section>
+
+  <section id="combinatoria">
+    <div class="rejilla" id="kpisComb"></div>
+    <div class="dos">
+      <div class="panel"><h3>APFD por versión y estrategia de priorización</h3><p class="nota">Mayor es mejor: las fallas se detectan antes en la secuencia de casos.</p><div class="lienzo"><canvas id="gApfd"></canvas></div></div>
+      <div class="panel"><h3>Factores que aprendió el modelo</h3><p class="nota">Pesos de la regresión logística entrenada con el historial de ejecuciones.</p><div class="lienzo"><canvas id="gFactores"></canvas></div></div>
+    </div>
+    <div class="panel"><h3>Casos priorizados para la próxima versión</h3><div class="scroll" id="tablaCasos"></div></div>
+  </section>
+
+  <section id="comparacion">
+    <div class="dos">
+      <div class="panel"><h3>Defectos detectados (de 12 sembrados)</h3><p class="nota">Separados por tipo de defecto.</p><div class="lienzo"><canvas id="gDeteccion"></canvas></div></div>
+      <div class="panel"><h3>Beneficio neto acumulado a 6 meses (USD)</h3><p class="nota">Beneficio menos costo, según los supuestos de comparacion/supuestos.json. El ROI final está en la tabla.</p><div class="lienzo"><canvas id="gRoi"></canvas></div></div>
+    </div>
+    <div class="dos">
+      <div class="panel"><h3>Indicadores por enfoque</h3><div id="tablaEnfoques"></div></div>
+      <div class="panel"><h3>Pruebas de hipótesis</h3><div id="tablaHipotesis"></div></div>
+    </div>
+    <div class="panel"><h3>Matriz de detección (escenarios que fallan con cada defecto)</h3><div class="scroll" id="tablaMatriz"></div></div>
+  </section>
+
+  <section id="confiabilidad">
+    <div class="rejilla" id="kpisConf"></div>
+    <div class="dos">
+      <div class="panel"><h3>Crecimiento de confiabilidad por módulo</h3><p class="nota">Fallas acumuladas observadas (puntos) y modelos ajustados; eje X logarítmico.</p>
+        <select id="selModulo"></select><div class="lienzo"><canvas id="gCurva"></canvas></div></div>
+      <div class="panel"><h3>Aporte de cada módulo a la tasa de fallas por venta</h3><p class="nota">Considera cuántas veces se usa cada módulo en una venta.</p><div class="lienzo"><canvas id="gAporte"></canvas></div></div>
+    </div>
+    <div class="panel"><h3>Predicción integrada por módulo</h3><div id="tablaConf"></div></div>
+  </section>
+</main>
+<footer>Datos generados por <code>npm run pipeline</code>. Abrir este archivo directamente en el navegador; no requiere servidor.</footer>
+
+<script>
+const D = window.DATOS || {};
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const S = [css('--series-1'), css('--series-2'), css('--series-3'), css('--series-4')];
+Chart.defaults.font.family = '"Segoe UI", Arial, sans-serif';
+Chart.defaults.color = css('--text-secondary');
+Chart.defaults.borderColor = '#eceef1';
+Chart.defaults.plugins.tooltip.mode = 'nearest';
+Chart.defaults.elements.bar.borderRadius = 4;
+Chart.defaults.elements.bar.borderSkipped = 'start';
+Chart.defaults.elements.line.borderWidth = 2;
+const f = (x, d = 1) => (x === null || x === undefined || Number.isNaN(x) ? '—' : Number(x).toLocaleString('es-EC', { maximumFractionDigits: d, minimumFractionDigits: Number.isInteger(Number(x)) ? 0 : d }));
+const corto = (t, n = 36) => (t.length > n ? t.slice(0, n - 1) + '…' : t);
+const pct = (x, d = 1) => `${f(x, d)} %`;
+const nombres = { jasmine: 'Jasmine', sinCodigo: 'Sin código', selenium: 'Selenium' };
+const pv = (p) => (p < 0.001 ? '< 0,001' : f(p, 3));
+
+const tabs = [['resumen', 'Resumen'], ['calidad', 'Calidad del código'], ['metricas', 'Métricas de pruebas'], ['combinatoria', 'Combinatoria'], ['comparacion', 'Comparación de enfoques'], ['confiabilidad', 'Confiabilidad']];
+const nav = document.getElementById('pestanas');
+const dibujadas = new Set();
+function mostrar(id) {
+  document.querySelectorAll('section').forEach((s) => s.classList.toggle('activa', s.id === id));
+  nav.querySelectorAll('button').forEach((b) => b.setAttribute('aria-selected', b.dataset.id === id));
+  if (!dibujadas.has(id)) { dibujadas.add(id); (dibujar[id] || (() => {}))(); }
+  try { localStorage.setItem('pestana', id); } catch (e) { /* sin almacenamiento */ }
+}
+tabs.forEach(([id, t]) => { const b = document.createElement('button'); b.textContent = t; b.dataset.id = id; b.setAttribute('role', 'tab'); b.onclick = () => mostrar(id); nav.appendChild(b); });
+document.getElementById('fecha').textContent = D.generado ? `Resultados del ${new Date(D.generado).toLocaleString('es-EC')}` : 'Sin datos: ejecute npm run pipeline';
+
+function tarjetas(id, lista) {
+  document.getElementById(id).innerHTML = lista.map(([v, e]) => `<div class="tarjeta"><div class="valor">${v}</div><div class="etiqueta">${e}</div></div>`).join('');
+}
+function tabla(id, cab, filas, num = []) {
+  const el = document.getElementById(id);
+  let orden = null, asc = true;
+  const pintar = () => {
+    const fs = orden === null ? filas : [...filas].sort((a, b) => ((a[orden].v ?? a[orden]) > (b[orden].v ?? b[orden]) ? 1 : -1) * (asc ? 1 : -1));
+    el.innerHTML = `<table><thead><tr>${cab.map((c, i) => `<th class="${num.includes(i) ? 'num' : ''}" data-i="${i}">${c}</th>`).join('')}</tr></thead><tbody>${
+      fs.map((r) => `<tr>${r.map((c, i) => `<td class="${num.includes(i) ? 'num' : ''}">${c && c.t !== undefined ? c.t : c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    el.querySelectorAll('th').forEach((th) => { th.onclick = () => { const i = Number(th.dataset.i); asc = orden === i ? !asc : true; orden = i; pintar(); }; });
+  };
+  pintar();
+}
+const ejesPct = { y: { beginAtZero: true, max: 100, ticks: { callback: (v) => `${v} %` } } };
+
+const dibujar = {
+  resumen() {
+    const p = D.pipeline || { etapas: [] };
+    const apr = p.etapas.filter((e) => e.estado === 'aprobada').length;
+    const conf = D.confiabilidad && D.confiabilidad.sistema;
+    tarjetas('kpis', [
+      [`${apr}/${p.etapas.length}`, 'etapas del pipeline aprobadas'],
+      [D.cobertura ? pct(D.cobertura.lines.pct) : '—', 'cobertura de líneas'],
+      [pct(D.puntajeFinal), `puntaje de mutación (inicial ${pct(D.puntajeInicial)})`],
+      [D.hibrido ? D.hibrido.total : '—', `pruebas del framework híbrido (${D.hibrido ? D.hibrido.generadas : 0} generadas)`],
+      [D.orquestacion ? f(D.orquestacion.apfdMedio.riesgo, 3) : '—', 'APFD medio priorizando por riesgo'],
+      [conf ? f(conf.confiabilidad100Ventas, 3) : '—', 'confiabilidad estimada para 100 ventas'],
+    ]);
+    tabla('tablaPipeline', ['#', 'Etapa', 'Herramienta', 'Estado', 'Puerta de calidad', 'Resultados', 'Duración (s)'],
+      p.etapas.map((e, i) => [i + 1, e.etapa, e.herramienta, `<span class="estado ${e.estado}">${e.estado}</span>`, e.puerta || '—',
+        Object.entries(e.metricas || {}).slice(0, 5).map(([k, v]) => `${k}: ${typeof v === 'number' ? f(v, 2) : Array.isArray(v) ? v.join(', ') : v}`).join('<br>'), { t: f(e.segundos), v: e.segundos || 0 }]), [0, 6]);
+  },
+  calidad() {
+    const m = D.mutacion || {};
+    const mods = Object.keys(m);
+    new Chart(document.getElementById('gMutacion'), { type: 'bar', data: { labels: mods, datasets: [
+      { label: 'Eliminados', data: mods.map((k) => m[k].eliminados), backgroundColor: S[0] },
+      { label: 'Tiempo agotado', data: mods.map((k) => m[k].tiempoAgotado), backgroundColor: S[2] },
+      { label: 'Sobrevivientes', data: mods.map((k) => m[k].sobrevivientes + m[k].sinCobertura), backgroundColor: S[1] }] },
+      options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true } }, datasets: { bar: { borderWidth: { top: 2 }, borderColor: '#fff' } } } });
+    const c = D.cobertura;
+    if (c) new Chart(document.getElementById('gCobertura'), { type: 'bar', data: { labels: ['Sentencias', 'Ramas', 'Funciones', 'Líneas'],
+      datasets: [{ label: 'Cobertura', data: [c.statements.pct, c.branches.pct, c.functions.pct, c.lines.pct], backgroundColor: S[0] }] },
+      options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: ejesPct } });
+    const e = D.pipeline && D.pipeline.etapas.find((x) => x.etapa === 'Análisis estático');
+    tabla('tablaEstatico', ['Indicador', 'Valor'], e ? [['Errores (todo el repositorio)', e.metricas.errores], ['Advertencias (todo el repositorio)', e.metricas.advertencias],
+      ['Advertencias en src/', e.metricas.advertenciasEnProduccion], ['Reglas con advertencias en src/', (e.metricas.reglas || []).join(', ') || 'ninguna'], ['SonarQube', e.metricas.sonarqube]] : [['Sin datos', '']]);
+  },
+  metricas() {
+    const M = D.metricas; if (!M) return;
+    const r = M.resumen;
+    tarjetas('kpisMetricas', [[r.pruebas, 'pruebas analizadas'], [f(r.complejidad.media, 2), 'complejidad ciclomática media por prueba'],
+      [r.inestables.length, 'pruebas inestables detectadas'], [`${f(r.tiempos.suiteMedia)} ms`, `tiempo medio de la suite (p95 ${f(r.tiempos.suiteP95)} ms)`],
+      [f(r.coberturaDefectos.pearson.r, 3), 'correlación cobertura–defectos (r)']]);
+    new Chart(document.getElementById('gCobDef'), { type: 'scatter', data: { datasets: [{ label: 'Subconjunto de pruebas', data: M.muestras.map((x) => ({ x: 100 * x.cobertura, y: 100 * x.deteccion })),
+      backgroundColor: S[0] + '99', pointRadius: 4, pointHoverRadius: 6 }] },
+      options: { maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => `cobertura ${f(c.parsed.x)} %, detección ${f(c.parsed.y)} %` } } },
+        scales: { x: { title: { display: true, text: 'Mutantes cubiertos (%)' }, min: 0, max: 100 }, y: { title: { display: true, text: 'Mutantes eliminados (%)' }, min: 0, max: 100 } } } });
+    const l = r.tiempos.lentas;
+    new Chart(document.getElementById('gLentas'), { type: 'bar', data: { labels: l.map((x) => corto(x.id)),
+      datasets: [{ label: 'Media (ms)', data: l.map((x) => x.media), backgroundColor: S[0] }] },
+      options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } } } });
+    const pintar = (q = '') => tabla('tablaPruebas', ['Prueba', 'Archivo', 'CC', 'Afirmaciones', 'Media (ms)', 'CV', 'Aprobación', 'Inestable'],
+      M.porPrueba.filter((p) => (p.id + p.archivo).toLowerCase().includes(q.toLowerCase())).map((p) => [p.id, p.archivo, p.cc ?? '—', p.expects ?? '—',
+        { t: f(p.media, 2), v: p.media }, { t: f(p.cv, 2), v: p.cv }, { t: pct(100 * p.tasaAprobacion, 0), v: p.tasaAprobacion },
+        p.tasaAprobacion < 1 ? '<span class="no">sí</span>' : 'no']), [2, 3, 4, 5, 6]);
+    pintar();
+    document.getElementById('filtroPruebas').oninput = (e) => pintar(e.target.value);
+  },
+  combinatoria() {
+    const O = D.orquestacion; if (!O) return;
+    tarjetas('kpisComb', [[O.casos, `casos t=${O.t} (IPOG); PICT generó ${O.casosPICT}`], [pct(O.cobertura.porcentaje), `de ${O.cobertura.total} pares válidos cubiertos`],
+      [O.casosT3, 'casos para t=3'], [f(O.apfdMedio.aleatorio, 3), 'APFD medio en orden aleatorio'], [f(O.apfdMedio.riesgo, 3), 'APFD medio por riesgo'], [f(O.apfdMedio.aprendido, 3), 'APFD medio aprendido (v1.2–v1.6)']]);
+    const v = O.versiones;
+    new Chart(document.getElementById('gApfd'), { type: 'bar', data: { labels: v.map((x) => x.version), datasets: [
+      { label: 'Aleatorio (media de 200)', data: v.map((x) => x.aleatorio), backgroundColor: '#9aa0a6' },
+      { label: 'Riesgo', data: v.map((x) => x.riesgo.apfd), backgroundColor: S[0] },
+      { label: 'Aprendido', data: v.map((x) => (x.aprendido ? x.aprendido.apfd : null)), backgroundColor: S[1] },
+      { label: 'Combinado', data: v.map((x) => x.combinado.apfd), backgroundColor: S[2] }] },
+      options: { maintainAspectRatio: false, scales: { y: { min: 0, max: 1 } } } });
+    const fa = O.factoresAprendidos;
+    new Chart(document.getElementById('gFactores'), { type: 'bar', data: { labels: fa.map((x) => corto(x.factor.replace(/&/g, ' + '), 40)), datasets: [{ label: 'Peso', data: fa.map((x) => x.peso), backgroundColor: S[1] }] },
+      options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } } } });
+    tabla('tablaCasos', ['Prioridad', 'Pasajero', 'Destino', 'Pago', 'Canal', 'Clase', 'Boletos', 'Riesgo', 'P(falla)'],
+      O.casosSiguiente.map((c, i) => [i + 1, c.tipoPasajero, c.destino, c.metodoPago, c.canal, c.clase, c.boletos, f(c.riesgo, 3), f(c.probFalla, 3)]), [0, 6, 7, 8]);
+  },
+  comparacion() {
+    const C = D.comparacion; if (!C) return;
+    const E = ['jasmine', 'sinCodigo', 'selenium'];
+    const det = C.estadistica.deteccion.porEnfoque;
+    new Chart(document.getElementById('gDeteccion'), { type: 'bar', data: { labels: E.map((e) => nombres[e]), datasets: [
+      { label: 'Lógica', data: E.map((e) => det[e].logica), backgroundColor: S[0] }, { label: 'Interfaz', data: E.map((e) => det[e].interfaz), backgroundColor: S[1] }] },
+      options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, max: 12 } } } });
+    new Chart(document.getElementById('gRoi'), { type: 'line', data: { labels: [1, 2, 3, 4, 5, 6].map((m) => `Mes ${m}`), datasets: E.map((e, i) => ({
+      label: nombres[e], data: C.roi[e].meses.map((m) => m.beneficio - m.costo), borderColor: S[i], backgroundColor: S[i], pointRadius: 4 })) },
+      options: { maintainAspectRatio: false, scales: { y: { title: { display: true, text: 'USD' } } },
+        plugins: { tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ${f(c.parsed.y, 0)} USD` } } } } });
+    const t = C.estadistica.tiempoEjecucion.descriptivos, es = C.estadistica.esfuerzo.descriptivos;
+    tabla('tablaEnfoques', ['Indicador', ...E.map((e) => nombres[e])], [
+      ['Defectos detectados', ...E.map((e) => `${det[e].detectados.length}/12`)],
+      ['Tiempo medio por escenario (ms)', ...E.map((e) => f(t[e].media, 1))],
+      ['Varianza del tiempo (ms²)', ...E.map((e) => f(t[e].varianza, 1))],
+      ['Esfuerzo estimado total (min)', ...E.map((e) => f(es[e].total, 0))],
+      ['Escenarios rotos tras rediseño', ...E.map((e) => C.mantenimiento[e].rotos.length)],
+      ['Localizadores a reparar', ...E.map((e) => C.mantenimiento[e].localizadores.length)],
+      ['ROI a 6 meses', ...E.map((e) => pct(100 * C.roi[e].roi6, 0))]]);
+    const s = C.estadistica;
+    tabla('tablaHipotesis', ['Hipótesis nula', 'Prueba', 'Estadístico', 'p', 'Decisión (α = 0,05)'], [
+      ['El tiempo de ejecución es igual en los 3 enfoques', 'ANOVA', `F = ${f(s.tiempoEjecucion.anova.F, 2)}`, pv(s.tiempoEjecucion.anova.p), s.tiempoEjecucion.anova.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['Ídem (no paramétrica)', 'Kruskal-Wallis', `H = ${f(s.tiempoEjecucion.kruskal.H, 2)}`, pv(s.tiempoEjecucion.kruskal.p), s.tiempoEjecucion.kruskal.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['Las varianzas del tiempo son iguales', 'Levene (Brown-Forsythe)', `F = ${f(s.tiempoEjecucion.levene.F, 2)}`, pv(s.tiempoEjecucion.levene.p), s.tiempoEjecucion.levene.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['Selenium y sin código tardan lo mismo', 't de Welch', `t = ${f(s.tiempoEjecucion.welchSeleniumVsSinCodigo.t, 2)}`, pv(s.tiempoEjecucion.welchSeleniumVsSinCodigo.p), s.tiempoEjecucion.welchSeleniumVsSinCodigo.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['El esfuerzo es igual en los 3 enfoques', 'Kruskal-Wallis', `H = ${f(s.esfuerzo.kruskal.H, 2)}`, pv(s.esfuerzo.kruskal.p), s.esfuerzo.kruskal.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['La detección no depende del enfoque', 'Chi-cuadrado', `χ² = ${f(s.deteccion.chiCuadrado.x2, 2)}`, pv(s.deteccion.chiCuadrado.p), s.deteccion.chiCuadrado.p < 0.05 ? 'Se rechaza' : 'No se rechaza'],
+      ['No hay correlación esfuerzo–detección', 'Spearman', `ρ = ${f(s.correlaciones.esfuerzoVsDeteccion.spearman.r, 3)}`, pv(s.correlaciones.esfuerzoVsDeteccion.spearman.p), s.correlaciones.esfuerzoVsDeteccion.spearman.p < 0.05 ? 'Se rechaza' : 'No se rechaza']]);
+    tabla('tablaMatriz', ['Defecto', 'Tipo', ...E.map((e) => nombres[e])], Object.entries(C.defectos).map(([d, x]) => [`D${d}. ${x.descripcion}`, x.tipo,
+      ...E.map((e) => (C.deteccion[e][d].length ? `<span class="si">✓</span> ${C.deteccion[e][d].join(', ')}` : '<span class="no">✗ no detectado</span>'))]));
+  },
+  confiabilidad() {
+    const R = D.confiabilidad; if (!R) return;
+    const mods = Object.keys(R.modulos);
+    tarjetas('kpisConf', [[f(R.sistema.confiabilidad100Ventas, 3), 'R(100 ventas) del sistema'], [f(R.sistema.ventasEntreFallas, 0), 'ventas esperadas entre fallas'],
+      [R.replicas, 'ciclos históricos de prueba usados'], [R.horizonte, 'ejecuciones futuras predichas por módulo']]);
+    const sel = document.getElementById('selModulo');
+    sel.innerHTML = mods.map((m) => `<option>${m}</option>`).join('');
+    let g;
+    const pintar = () => {
+      const c = R.modulos[sel.value].curva;
+      if (g) g.destroy();
+      g = new Chart(document.getElementById('gCurva'), { type: 'line', data: { datasets: [
+        { label: 'Observadas (media)', data: c.map((p) => ({ x: p.t, y: p.observadas })), showLine: false, pointRadius: 5, borderColor: '#191919', backgroundColor: '#191919' },
+        { label: 'Goel-Okumoto', data: c.map((p) => ({ x: p.t, y: p.goelOkumoto })), borderColor: S[0], backgroundColor: S[0], pointRadius: 0 },
+        { label: 'Musa-Okumoto', data: c.map((p) => ({ x: p.t, y: p.musaOkumoto })), borderColor: S[1], backgroundColor: S[1], pointRadius: 0 }] },
+        options: { maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+          scales: { x: { type: 'logarithmic', title: { display: true, text: 'Ejecuciones de prueba' } }, y: { title: { display: true, text: 'Fallas acumuladas' }, beginAtZero: true } } } });
+    };
+    sel.onchange = pintar; pintar();
+    new Chart(document.getElementById('gAporte'), { type: 'bar', data: { labels: mods, datasets: [{ label: 'Aporte (%)', data: mods.map((m) => 100 * R.sistema.aportePorModulo[m]), backgroundColor: S[0] }] },
+      options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: ejesPct } });
+    tabla('tablaConf', ['Módulo', 'CC', 'Fallas observadas', 'GO: a / b', 'Pesos GO / MO / previa', 'Fallas próximas (IC 90 %)', 'R(1000 usos)', 'Usos por venta'],
+      mods.map((m) => { const x = R.modulos[m]; return [m, x.metricas.cc, f(x.fallasObservadasMedia, 1), x.goelOkumoto ? `${f(x.goelOkumoto.a, 1)} / ${f(x.goelOkumoto.b, 3)}` : '—',
+        Object.values(x.pesos).map((p) => f(p, 2)).join(' / '), `${f(x.prediccion.fallasEsperadas, 2)} (${x.prediccion.intervalo90.join('–')})`, f(x.prediccion.confiabilidad1000, 3), x.usosPorVenta]; }), [1, 2, 6, 7]);
+  },
+};
+let inicial = 'resumen';
+try { inicial = localStorage.getItem('pestana') || 'resumen'; } catch (e) { /* sin almacenamiento */ }
+mostrar(tabs.some(([id]) => id === inicial) ? inicial : 'resumen');
+</script>
+</body>
+</html>

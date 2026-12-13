@@ -1,0 +1,738 @@
+{
+  "fecha": "2026-12-12T23:11:22.677Z",
+  "replicas": 20,
+  "ejecucionesPorModulo": 2000,
+  "horizonte": 2000,
+  "usosPorVenta": {
+    "venta": 1,
+    "tarifas": 1,
+    "reservas": 1,
+    "pagos": 0.85,
+    "busqueda": 30
+  },
+  "modulos": {
+    "tarifas": {
+      "metricas": {
+        "cc": 25,
+        "funciones": 4,
+        "loc": 36
+      },
+      "fallasDetectables": 65,
+      "fallasObservadasMedia": 65,
+      "perfilDeUso": {
+        "groseras": 63,
+        "sutiles": 2,
+        "inactivas": 18
+      },
+      "previaComplejidad": {
+        "densidad": 3.5,
+        "fallasEsperadas": 87.5
+      },
+      "goelOkumoto": {
+        "a": 65,
+        "b": 0.08382770183131286,
+        "aic": 795.9716621584519,
+        "residuales": 0
+      },
+      "musaOkumoto": {
+        "lambda0": 27.08663840133626,
+        "theta": 0.13712656881636842,
+        "aic": 1152.0528596441252
+      },
+      "validacion": {
+        "T0": 100,
+        "realesDespues": 0.95,
+        "prediccion": {
+          "go": 0.001483184441738672,
+          "mo": 36.36334836555086,
+          "previa": 23.450000000000003
+        },
+        "errorRelativo": {
+          "go": 0.9984387532192225,
+          "mo": 37.27720880584301,
+          "previa": 23.684210526315795
+        }
+      },
+      "pesos": {
+        "go": 0.9297383206010116,
+        "mo": 0.027323083620451077,
+        "previa": 0.04293859577853743
+      },
+      "prediccion": {
+        "horizonte": 2000,
+        "fallasEsperadas": 1.1042176783898765,
+        "porModelo": {
+          "go": 0,
+          "mo": 5.054307752783004,
+          "previa": 22.5
+        },
+        "intervalo90": [
+          0,
+          3
+        ],
+        "intensidad": 0.0005521088391949382,
+        "intensidadIntervalo90": [
+          0.0005518653389494131,
+          0.0005523857620605531
+        ],
+        "mttfEjecuciones": 1811.2370768382514,
+        "confiabilidad1000": 0.35102416709374795,
+        "errorValidacionIntegrado": 1.1072082658213114
+      },
+      "usosPorVenta": 1,
+      "curva": [
+        {
+          "t": 1,
+          "observadas": 24.65,
+          "goelOkumoto": 5.226670405775749,
+          "musaOkumoto": 11.307801151830736
+        },
+        {
+          "t": 2,
+          "observadas": 32.55,
+          "goelOkumoto": 10.033062603388235,
+          "musaOkumoto": 15.54498283901215
+        },
+        {
+          "t": 5,
+          "observadas": 43.1,
+          "goelOkumoto": 22.255148270996703,
+          "musaOkumoto": 21.68853115871888
+        },
+        {
+          "t": 10,
+          "observadas": 49.7,
+          "goelOkumoto": 36.89042539485422,
+          "musaOkumoto": 26.554603570341357
+        },
+        {
+          "t": 20,
+          "observadas": 54.65,
+          "goelOkumoto": 52.84387408488836,
+          "musaOkumoto": 31.513175333959726
+        },
+        {
+          "t": 50,
+          "observadas": 61.2,
+          "goelOkumoto": 64.01685417375138,
+          "musaOkumoto": 38.13690404447417
+        },
+        {
+          "t": 100,
+          "observadas": 64.05,
+          "goelOkumoto": 64.98512960437431,
+          "musaOkumoto": 43.172147870292875
+        },
+        {
+          "t": 200,
+          "observadas": 64.7,
+          "goelOkumoto": 64.99999659802052,
+          "musaOkumoto": 48.217149357297494
+        },
+        {
+          "t": 500,
+          "observadas": 65,
+          "goelOkumoto": 65,
+          "musaOkumoto": 54.893345009408094
+        },
+        {
+          "t": 1000,
+          "observadas": 65,
+          "goelOkumoto": 65,
+          "musaOkumoto": 59.94618097932935
+        },
+        {
+          "t": 2000,
+          "observadas": 65,
+          "goelOkumoto": 65,
+          "musaOkumoto": 64.9999980387857
+        }
+      ],
+      "validacionProspectiva": {
+        "fallasReales": 0,
+        "predichas": 1.1042176783898765
+      }
+    },
+    "busqueda": {
+      "metricas": {
+        "cc": 7,
+        "funciones": 1,
+        "loc": 24
+      },
+      "fallasDetectables": 26,
+      "fallasObservadasMedia": 26,
+      "perfilDeUso": {
+        "groseras": 19,
+        "sutiles": 7,
+        "inactivas": 3
+      },
+      "previaComplejidad": {
+        "densidad": 3.1,
+        "fallasEsperadas": 21.7
+      },
+      "goelOkumoto": {
+        "a": 26,
+        "b": 0.049382716049382706,
+        "aic": 1824.0605857523124,
+        "residuales": 0
+      },
+      "musaOkumoto": {
+        "lambda0": 12.273266778742855,
+        "theta": 0.3482114438315184,
+        "aic": 1473.615287196575
+      },
+      "validacion": {
+        "T0": 100,
+        "realesDespues": 1.5,
+        "prediccion": {
+          "go": 0.002643359493468722,
+          "mo": 13.295720125808124,
+          "previa": 0
+        },
+        "errorRelativo": {
+          "go": 0.9982377603376875,
+          "mo": 7.863813417205416,
+          "previa": 1
+        }
+      },
+      "pesos": {
+        "go": 0.46809872852360007,
+        "mo": 0.0645524539939655,
+        "previa": 0.46734881748243434
+      },
+      "prediccion": {
+        "horizonte": 2000,
+        "fallasEsperadas": 0.1284868043692877,
+        "porModelo": {
+          "go": 0,
+          "mo": 1.9904247851103989,
+          "previa": 0
+        },
+        "intervalo90": [
+          0,
+          1
+        ],
+        "intensidad": 0.00006424340218464385,
+        "intensidadIntervalo90": [
+          0.0000638183007124942,
+          0.00006477956737141833
+        ],
+        "mttfEjecuciones": 15565.800782559283,
+        "confiabilidad1000": 0.9275959158730901,
+        "errorValidacionIntegrado": 0.4269941900294709
+      },
+      "usosPorVenta": 30,
+      "curva": [
+        {
+          "t": 1,
+          "observadas": 12.25,
+          "goelOkumoto": 1.2527636049996793,
+          "musaOkumoto": 4.775060399823766
+        },
+        {
+          "t": 2,
+          "observadas": 14.8,
+          "goelOkumoto": 2.44516503115275,
+          "musaOkumoto": 6.47958939555377
+        },
+        {
+          "t": 5,
+          "observadas": 18.05,
+          "goelOkumoto": 5.688586736709588,
+          "musaOkumoto": 8.924611680099257
+        },
+        {
+          "t": 10,
+          "observadas": 19.5,
+          "goelOkumoto": 10.132557355685783,
+          "musaOkumoto": 10.850282640492622
+        },
+        {
+          "t": 20,
+          "observadas": 20.1,
+          "goelOkumoto": 16.31631784343841,
+          "musaOkumoto": 12.807855706251349
+        },
+        {
+          "t": 50,
+          "observadas": 22.7,
+          "goelOkumoto": 23.79889229581422,
+          "musaOkumoto": 15.419280603073327
+        },
+        {
+          "t": 100,
+          "observadas": 24.5,
+          "goelOkumoto": 25.813658649022077,
+          "musaOkumoto": 17.403177107489174
+        },
+        {
+          "t": 200,
+          "observadas": 25.65,
+          "goelOkumoto": 25.998664496189065,
+          "musaOkumoto": 19.390415877601015
+        },
+        {
+          "t": 500,
+          "observadas": 26,
+          "goelOkumoto": 25.999999999508354,
+          "musaOkumoto": 22.019822099909565
+        },
+        {
+          "t": 1000,
+          "observadas": 26,
+          "goelOkumoto": 26,
+          "musaOkumoto": 24.009743124067043
+        },
+        {
+          "t": 2000,
+          "observadas": 26,
+          "goelOkumoto": 26,
+          "musaOkumoto": 25.999999959396927
+        }
+      ],
+      "validacionProspectiva": {
+        "fallasReales": 0,
+        "predichas": 0.1284868043692877
+      }
+    },
+    "pagos": {
+      "metricas": {
+        "cc": 20,
+        "funciones": 3,
+        "loc": 39
+      },
+      "fallasDetectables": 60,
+      "fallasObservadasMedia": 60,
+      "perfilDeUso": {
+        "groseras": 54,
+        "sutiles": 6,
+        "inactivas": 23
+      },
+      "previaComplejidad": {
+        "densidad": 3.234042553191489,
+        "fallasEsperadas": 64.68085106382978
+      },
+      "goelOkumoto": {
+        "a": 60,
+        "b": 0.03453138039193116,
+        "aic": 3055.7013509418816,
+        "residuales": 0
+      },
+      "musaOkumoto": {
+        "lambda0": 22.564706948273027,
+        "theta": 0.1466261973494036,
+        "aic": 2147.6840893772546
+      },
+      "validacion": {
+        "T0": 100,
+        "realesDespues": 2.8,
+        "prediccion": {
+          "go": 0.03312534076958684,
+          "mo": 33.16753293155379,
+          "previa": 7.480851063829775
+        },
+        "errorRelativo": {
+          "go": 0.988169521153719,
+          "mo": 10.845547475554925,
+          "previa": 1.6717325227963482
+        }
+      },
+      "pesos": {
+        "go": 0.583566590480531,
+        "mo": 0.05801622794499031,
+        "previa": 0.3584171815744786
+      },
+      "prediccion": {
+        "horizonte": 2000,
+        "fallasEsperadas": 1.9519281239213893,
+        "porModelo": {
+          "go": 0,
+          "mo": 4.726792622809604,
+          "previa": 4.680851063829778
+        },
+        "intervalo90": [
+          0,
+          4
+        ],
+        "intensidad": 0.0009759640619606947,
+        "intensidadIntervalo90": [
+          0.0009753550162085252,
+          0.000976563532020575
+        ],
+        "mttfEjecuciones": 1024.627892538397,
+        "confiabilidad1000": 0.15911792790121587,
+        "errorValidacionIntegrado": 0.651732695420614
+      },
+      "usosPorVenta": 0.85,
+      "curva": [
+        {
+          "t": 1,
+          "observadas": 24.2,
+          "goelOkumoto": 2.0365185641151173,
+          "musaOkumoto": 9.96143768306956
+        },
+        {
+          "t": 2,
+          "observadas": 27.05,
+          "goelOkumoto": 4.0039136638638055,
+          "musaOkumoto": 13.847476723424066
+        },
+        {
+          "t": 5,
+          "observadas": 31.5,
+          "goelOkumoto": 9.51442457847672,
+          "musaOkumoto": 19.53708515953344
+        },
+        {
+          "t": 10,
+          "observadas": 37.1,
+          "goelOkumoto": 17.520111239294746,
+          "musaOkumoto": 24.067186560245528
+        },
+        {
+          "t": 20,
+          "observadas": 45.55,
+          "goelOkumoto": 29.92431751463512,
+          "musaOkumoto": 28.693710768057404
+        },
+        {
+          "t": 50,
+          "observadas": 53.7,
+          "goelOkumoto": 49.32637716218141,
+          "musaOkumoto": 34.88167896005904
+        },
+        {
+          "t": 100,
+          "observadas": 57.2,
+          "goelOkumoto": 58.10122959193329,
+          "musaOkumoto": 39.58846659042679
+        },
+        {
+          "t": 200,
+          "observadas": 58.4,
+          "goelOkumoto": 59.93991118229084,
+          "musaOkumoto": 44.305491154227454
+        },
+        {
+          "t": 500,
+          "observadas": 59.5,
+          "goelOkumoto": 59.99999809560395,
+          "musaOkumoto": 50.548474825387366
+        },
+        {
+          "t": 1000,
+          "observadas": 59.75,
+          "goelOkumoto": 59.99999999999994,
+          "musaOkumoto": 55.27372232769271
+        },
+        {
+          "t": 2000,
+          "observadas": 60,
+          "goelOkumoto": 60,
+          "musaOkumoto": 59.99999979361298
+        }
+      ],
+      "validacionProspectiva": {
+        "fallasReales": 0,
+        "predichas": 1.9519281239213893
+      }
+    },
+    "reservas": {
+      "metricas": {
+        "cc": 12,
+        "funciones": 3,
+        "loc": 23
+      },
+      "fallasDetectables": 47,
+      "fallasObservadasMedia": 46.7,
+      "perfilDeUso": {
+        "groseras": 42,
+        "sutiles": 5,
+        "inactivas": 10
+      },
+      "previaComplejidad": {
+        "densidad": 3,
+        "fallasEsperadas": 36
+      },
+      "goelOkumoto": {
+        "a": 46.7,
+        "b": 0.02424714434060228,
+        "aic": 3507.830507299668,
+        "residuales": 0
+      },
+      "musaOkumoto": {
+        "lambda0": 26.042760986924748,
+        "theta": 0.19787156565265168,
+        "aic": 1067.6795863394518
+      },
+      "validacion": {
+        "T0": 100,
+        "realesDespues": 3.55,
+        "prediccion": {
+          "go": 1.4011064308760979e-8,
+          "mo": 22.369124472142865,
+          "previa": 0
+        },
+        "errorRelativo": {
+          "go": 0.9999999960532213,
+          "mo": 5.301161823138835,
+          "previa": 1
+        }
+      },
+      "pesos": {
+        "go": 0.4537905365573831,
+        "mo": 0.09241892851342545,
+        "previa": 0.4537905349291915
+      },
+      "prediccion": {
+        "horizonte": 2000,
+        "fallasEsperadas": 0.3237222902978699,
+        "porModelo": {
+          "go": 0,
+          "mo": 3.5027704335572736,
+          "previa": 0
+        },
+        "intervalo90": [
+          0,
+          1
+        ],
+        "intensidad": 0.00016186114514893496,
+        "intensidadIntervalo90": [
+          0.0001608563303911751,
+          0.00016351736227207273
+        ],
+        "mttfEjecuciones": 6178.134963025621,
+        "confiabilidad1000": 0.8274856201313218,
+        "errorValidacionIntegrado": 0.4176533741247956
+      },
+      "usosPorVenta": 1,
+      "curva": [
+        {
+          "t": 1,
+          "observadas": 26.85,
+          "goelOkumoto": 1.1187239009052221,
+          "musaOkumoto": 9.182519840499127
+        },
+        {
+          "t": 2,
+          "observadas": 29.7,
+          "goelOkumoto": 2.2106481622717653,
+          "musaOkumoto": 12.257219030406352
+        },
+        {
+          "t": 5,
+          "observadas": 35.45,
+          "goelOkumoto": 5.33196657969271,
+          "musaOkumoto": 16.612380981713844
+        },
+        {
+          "t": 10,
+          "observadas": 39.7,
+          "goelOkumoto": 10.055156551099339,
+          "musaOkumoto": 20.020095487647602
+        },
+        {
+          "t": 20,
+          "observadas": 41.8,
+          "goelOkumoto": 17.94529868534395,
+          "musaOkumoto": 23.474778031967375
+        },
+        {
+          "t": 50,
+          "observadas": 42.3,
+          "goelOkumoto": 32.806974555252665,
+          "musaOkumoto": 28.07628948937097
+        },
+        {
+          "t": 100,
+          "observadas": 43.15,
+          "goelOkumoto": 42.566891734295574,
+          "musaOkumoto": 31.569526321014553
+        },
+        {
+          "t": 200,
+          "observadas": 44,
+          "goelOkumoto": 46.334205911433955,
+          "musaOkumoto": 35.067645430363406
+        },
+        {
+          "t": 500,
+          "observadas": 45.45,
+          "goelOkumoto": 46.699746419189246,
+          "musaOkumoto": 39.69543999304214
+        },
+        {
+          "t": 1000,
+          "observadas": 46.3,
+          "goelOkumoto": 46.69999999862306,
+          "musaOkumoto": 43.19747515217778
+        },
+        {
+          "t": 2000,
+          "observadas": 46.7,
+          "goelOkumoto": 46.7,
+          "musaOkumoto": 46.70000045859573
+        }
+      ],
+      "validacionProspectiva": {
+        "fallasReales": 0,
+        "predichas": 0.3237222902978699
+      }
+    },
+    "venta": {
+      "metricas": {
+        "cc": 3,
+        "funciones": 1,
+        "loc": 12
+      },
+      "fallasDetectables": 14,
+      "fallasObservadasMedia": 14,
+      "perfilDeUso": {
+        "groseras": 14,
+        "sutiles": 0,
+        "inactivas": 0
+      },
+      "previaComplejidad": {
+        "densidad": 3.09375,
+        "fallasEsperadas": 9.28125
+      },
+      "goelOkumoto": {
+        "a": 14,
+        "b": 0.09739130434782609,
+        "aic": 950.3781714502859,
+        "residuales": 0
+      },
+      "musaOkumoto": {
+        "lambda0": 7.028797520854253,
+        "theta": 0.6516243066745765,
+        "aic": 1025.8427450851343
+      },
+      "validacion": {
+        "T0": 100,
+        "realesDespues": 0,
+        "prediccion": {
+          "go": 0.0008297421731917609,
+          "mo": 7.618978857537563,
+          "previa": 0
+        },
+        "errorRelativo": {
+          "go": 0.0016594843463835218,
+          "mo": 15.237957715075126,
+          "previa": 0
+        }
+      },
+      "pesos": {
+        "go": 0.49426093587428155,
+        "mo": 0.003275945390314586,
+        "previa": 0.502463118735404
+      },
+      "prediccion": {
+        "horizonte": 2000,
+        "fallasEsperadas": 0.0034844211452058835,
+        "porModelo": {
+          "go": 0,
+          "mo": 1.0636383486451457,
+          "previa": 0
+        },
+        "intervalo90": [
+          0,
+          0
+        ],
+        "intensidad": 0.0000017422105726029418,
+        "intensidadIntervalo90": [
+          0.0000017255879745962746,
+          0.0000017602134438165233
+        ],
+        "mttfEjecuciones": 573983.4298594311,
+        "confiabilidad1000": 0.9979638424972538,
+        "errorValidacionIntegrado": 0.050738935620621185
+      },
+      "usosPorVenta": 1,
+      "curva": [
+        {
+          "t": 1,
+          "observadas": 6.95,
+          "goelOkumoto": 1.2991867700673245,
+          "musaOkumoto": 2.6383500551209425
+        },
+        {
+          "t": 2,
+          "observadas": 8.65,
+          "goelOkumoto": 2.477810235597651,
+          "musaOkumoto": 3.5580088927418116
+        },
+        {
+          "t": 5,
+          "observadas": 9.65,
+          "goelOkumoto": 5.39708750723275,
+          "musaOkumoto": 4.8707617776474095
+        },
+        {
+          "t": 10,
+          "observadas": 10.55,
+          "goelOkumoto": 8.713564045842084,
+          "musaOkumoto": 5.902039067265073
+        },
+        {
+          "t": 20,
+          "observadas": 11.5,
+          "goelOkumoto": 12.003828207327606,
+          "musaOkumoto": 6.949277858024425
+        },
+        {
+          "t": 50,
+          "observadas": 13.15,
+          "goelOkumoto": 13.892526168373317,
+          "musaOkumoto": 8.34546634968085
+        },
+        {
+          "t": 100,
+          "observadas": 14,
+          "goelOkumoto": 13.999174955393963,
+          "musaOkumoto": 9.405848778856539
+        },
+        {
+          "t": 200,
+          "observadas": 14,
+          "goelOkumoto": 13.99999995137867,
+          "musaOkumoto": 10.467898317607771
+        },
+        {
+          "t": 500,
+          "observadas": 14,
+          "goelOkumoto": 14,
+          "musaOkumoto": 11.873058039459771
+        },
+        {
+          "t": 1000,
+          "observadas": 14,
+          "goelOkumoto": 14,
+          "musaOkumoto": 12.936445194883254
+        },
+        {
+          "t": 2000,
+          "observadas": 14,
+          "goelOkumoto": 14,
+          "musaOkumoto": 13.999999798746032
+        }
+      ],
+      "validacionProspectiva": {
+        "fallasReales": 0,
+        "predichas": 0.0034844211452058835
+      }
+    }
+  },
+  "sistema": {
+    "fallasPorVenta": 0.0034725837131223823,
+    "confiabilidad100Ventas": 0.7066227336272135,
+    "confiabilidad1000Ventas": 0.0310367369532328,
+    "ventasEntreFallas": 287.9700196200159,
+    "aportePorModulo": {
+      "tarifas": 0.15899079325535054,
+      "busqueda": 0.5550052136270538,
+      "pagos": 0.23889113156056388,
+      "reservas": 0.04661115714425704,
+      "venta": 0.0005017044127746682
+    }
+  }
+}

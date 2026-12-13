@@ -1,0 +1,1018 @@
+{
+  "deteccion": {
+    "jasmine": {
+      "0": [],
+      "1": [
+        "S03"
+      ],
+      "2": [
+        "S02",
+        "S10"
+      ],
+      "3": [
+        "S08"
+      ],
+      "4": [
+        "S02",
+        "S05"
+      ],
+      "5": [
+        "S10"
+      ],
+      "6": [
+        "S04"
+      ],
+      "7": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [
+        "S12"
+      ]
+    },
+    "sinCodigo": {
+      "0": [],
+      "1": [
+        "S03"
+      ],
+      "2": [
+        "S02",
+        "S10"
+      ],
+      "3": [
+        "S08"
+      ],
+      "4": [
+        "S02",
+        "S05"
+      ],
+      "5": [
+        "S10"
+      ],
+      "6": [
+        "S04"
+      ],
+      "7": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "8": [
+        "S01",
+        "S12"
+      ],
+      "9": [
+        "S04",
+        "S07"
+      ],
+      "10": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "11": [
+        "S11"
+      ],
+      "12": [
+        "S12"
+      ]
+    },
+    "selenium": {
+      "0": [],
+      "1": [
+        "S03"
+      ],
+      "2": [
+        "S02",
+        "S10"
+      ],
+      "3": [
+        "S08"
+      ],
+      "4": [
+        "S02",
+        "S05"
+      ],
+      "5": [
+        "S10"
+      ],
+      "6": [
+        "S04"
+      ],
+      "7": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "8": [
+        "S01",
+        "S12"
+      ],
+      "9": [
+        "S04",
+        "S07"
+      ],
+      "10": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "11": [
+        "S11"
+      ],
+      "12": [
+        "S12"
+      ]
+    }
+  },
+  "tiempos": {
+    "jasmine": {
+      "S01": [
+        0.949759,
+        0.87734,
+        1.266791,
+        0.861812,
+        0.879593
+      ],
+      "S02": [
+        0.141606,
+        0.132449,
+        0.235357,
+        0.146544,
+        0.138397
+      ],
+      "S03": [
+        0.149617,
+        0.192966,
+        0.189851,
+        0.144164,
+        0.142404
+      ],
+      "S04": [
+        0.095243,
+        0.05717,
+        0.128149,
+        0.056784,
+        0.185143
+      ],
+      "S05": [
+        0.065298,
+        0.056061,
+        0.102688,
+        0.056527,
+        0.059053
+      ],
+      "S06": [
+        0.043117,
+        0.039269,
+        0.059491,
+        0.042686,
+        0.041674
+      ],
+      "S07": [
+        0.131699,
+        0.131792,
+        0.18785,
+        0.163428,
+        0.137516
+      ],
+      "S08": [
+        0.042428,
+        0.03864,
+        0.076813,
+        0.044923,
+        0.041822
+      ],
+      "S09": [
+        0.176049,
+        0.180545,
+        0.21256,
+        0.185367,
+        0.179153
+      ],
+      "S10": [
+        0.090357,
+        0.088032,
+        0.103734,
+        0.088894,
+        0.090166
+      ],
+      "S11": [
+        0.054583,
+        0.08311,
+        0.107392,
+        0.054794,
+        0.073022
+      ],
+      "S12": [
+        0.106024,
+        0.066062,
+        0.079129,
+        0.055715,
+        0.061487
+      ]
+    },
+    "sinCodigo": {
+      "S01": [
+        340,
+        240,
+        212,
+        236,
+        212
+      ],
+      "S02": [
+        226,
+        162,
+        144,
+        149,
+        149
+      ],
+      "S03": [
+        217,
+        173,
+        152,
+        144,
+        146
+      ],
+      "S04": [
+        202,
+        165,
+        153,
+        138,
+        147
+      ],
+      "S05": [
+        201,
+        179,
+        149,
+        132,
+        146
+      ],
+      "S06": [
+        197,
+        180,
+        147,
+        145,
+        146
+      ],
+      "S07": [
+        217,
+        170,
+        147,
+        143,
+        150
+      ],
+      "S08": [
+        223,
+        167,
+        153,
+        142,
+        142
+      ],
+      "S09": [
+        164,
+        186,
+        144,
+        134,
+        152
+      ],
+      "S10": [
+        149,
+        171,
+        134,
+        134,
+        136
+      ],
+      "S11": [
+        215,
+        232,
+        185,
+        188,
+        193
+      ],
+      "S12": [
+        191,
+        182,
+        167,
+        170,
+        174
+      ]
+    },
+    "selenium": {
+      "S01": [
+        207.232876,
+        271.891206,
+        321.190672,
+        257.417375,
+        286.104113
+      ],
+      "S02": [
+        155.601068,
+        177.295705,
+        254.824959,
+        182.730621,
+        201.705876
+      ],
+      "S03": [
+        159.662144,
+        186.751828,
+        221.41716,
+        157.913593,
+        194.574133
+      ],
+      "S04": [
+        153.805012,
+        216.951317,
+        217.844682,
+        156.010324,
+        199.04858
+      ],
+      "S05": [
+        150.03659,
+        249.018438,
+        204.773716,
+        146.849728,
+        218.55106
+      ],
+      "S06": [
+        159.259519,
+        189.806517,
+        194.554087,
+        153.627647,
+        234.349016
+      ],
+      "S07": [
+        204.036358,
+        188.865622,
+        201.695362,
+        163.233564,
+        226.385882
+      ],
+      "S08": [
+        216.745276,
+        208.065216,
+        193.454283,
+        174.320003,
+        232.966912
+      ],
+      "S09": [
+        243.369545,
+        184.353776,
+        193.660767,
+        192.847425,
+        229.45736
+      ],
+      "S10": [
+        207.615333,
+        176.910851,
+        176.133143,
+        192.936604,
+        164.729517
+      ],
+      "S11": [
+        240.983511,
+        276.042516,
+        241.125343,
+        280.157241,
+        213.736003
+      ],
+      "S12": [
+        236.385209,
+        266.522084,
+        210.559677,
+        218.284506,
+        180.062904
+      ]
+    }
+  },
+  "mantenimiento": {
+    "jasmine": {
+      "rotos": [],
+      "localizadores": []
+    },
+    "sinCodigo": {
+      "rotos": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "localizadores": [
+        "Clase"
+      ],
+      "autoReparados": [
+        "Tipo de pasajero",
+        "Destino",
+        "Calcular",
+        "Comprar"
+      ]
+    },
+    "selenium": {
+      "rotos": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "localizadores": [
+        "tipoPasajero",
+        "destino",
+        "clase",
+        "calcular",
+        "comprar"
+      ]
+    }
+  },
+  "esfuerzo": {
+    "filas": [
+      {
+        "id": "S01",
+        "lineasJasmine": 3,
+        "lineasSelenium": 6,
+        "pasosSinCodigo": 10,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 52.08333333333334,
+          "sinCodigo": 24.583333333333332
+        }
+      },
+      {
+        "id": "S02",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S03",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S04",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S05",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S06",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S07",
+        "lineasJasmine": 3,
+        "lineasSelenium": 6,
+        "pasosSinCodigo": 10,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 52.08333333333334,
+          "sinCodigo": 24.583333333333332
+        }
+      },
+      {
+        "id": "S08",
+        "lineasJasmine": 3,
+        "lineasSelenium": 6,
+        "pasosSinCodigo": 10,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 52.08333333333334,
+          "sinCodigo": 24.583333333333332
+        }
+      },
+      {
+        "id": "S09",
+        "lineasJasmine": 3,
+        "lineasSelenium": 6,
+        "pasosSinCodigo": 10,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 52.08333333333334,
+          "sinCodigo": 24.583333333333332
+        }
+      },
+      {
+        "id": "S10",
+        "lineasJasmine": 3,
+        "lineasSelenium": 5,
+        "pasosSinCodigo": 9,
+        "minutos": {
+          "jasmine": 9.333333333333334,
+          "selenium": 47.08333333333334,
+          "sinCodigo": 22.583333333333332
+        }
+      },
+      {
+        "id": "S11",
+        "lineasJasmine": 5,
+        "lineasSelenium": 9,
+        "pasosSinCodigo": 13,
+        "minutos": {
+          "jasmine": 15.333333333333334,
+          "selenium": 67.08333333333334,
+          "sinCodigo": 30.583333333333332
+        }
+      },
+      {
+        "id": "S12",
+        "lineasJasmine": 4,
+        "lineasSelenium": 7,
+        "pasosSinCodigo": 11,
+        "minutos": {
+          "jasmine": 12.333333333333334,
+          "selenium": 57.08333333333334,
+          "sinCodigo": 26.583333333333332
+        }
+      }
+    ],
+    "comunSelenium": 53,
+    "objetosRepositorio": 11
+  },
+  "estadistica": {
+    "tiempoEjecucion": {
+      "anova": {
+        "F": 297.0390078623369,
+        "gl1": 2,
+        "gl2": 33,
+        "p": 0,
+        "eta2": 0.9473749690269972
+      },
+      "kruskal": {
+        "H": 27.896983738790937,
+        "gl": 2,
+        "p": 8.754814534439603e-7
+      },
+      "levene": {
+        "F": 3.0542528655050623,
+        "gl1": 2,
+        "gl2": 33,
+        "p": 0.06067430840529531,
+        "eta2": 0.1561937899909721
+      },
+      "welchSeleniumVsSinCodigo": {
+        "t": 3.039501775717823,
+        "gl": 21.999961043052934,
+        "p": 0.006016747132494782,
+        "d": 1.2408714037986772
+      },
+      "descriptivos": {
+        "jasmine": {
+          "media": 0.1778348166666667,
+          "desv": 0.253117251098113,
+          "varianza": 0.06406834280346518
+        },
+        "sinCodigo": {
+          "media": 173.0666666666667,
+          "desv": 27.280406999541007,
+          "varianza": 744.220606060606
+        },
+        "selenium": {
+          "media": 206.94068925,
+          "desv": 27.31673333543357,
+          "varianza": 746.2039201191877
+        }
+      }
+    },
+    "esfuerzo": {
+      "anova": {
+        "F": 351.63525630181056,
+        "gl1": 2,
+        "gl2": 33,
+        "p": 0,
+        "eta2": 0.9551795169912422
+      },
+      "kruskal": {
+        "H": 32.191616766467064,
+        "gl": 2,
+        "p": 1.0225374846850599e-7
+      },
+      "levene": {
+        "F": 4.27654676258993,
+        "gl1": 2,
+        "gl2": 33,
+        "p": 0.022311282935246424,
+        "eta2": 0.2058353012874229
+      },
+      "welchJasmineVsSelenium": {
+        "t": -22.81080056905675,
+        "gl": 13.128213035288024,
+        "p": 6.001865671123596e-12,
+        "d": -9.312470336429532
+      },
+      "descriptivos": {
+        "jasmine": {
+          "total": 120.99999999999999,
+          "media": 10.083333333333332,
+          "desv": 1.864744681524183,
+          "varianza": 3.477272727272727
+        },
+        "sinCodigo": {
+          "total": 291,
+          "media": 24.25,
+          "desv": 2.3868325657594203,
+          "varianza": 5.696969696969697
+        },
+        "selenium": {
+          "total": 615.0000000000002,
+          "media": 51.25000000000002,
+          "desv": 5.96708141439855,
+          "varianza": 35.60606060606061
+        }
+      }
+    },
+    "deteccion": {
+      "chiCuadrado": {
+        "x2": 9.000000000000002,
+        "gl": 2,
+        "p": 0.011108996538242266
+      },
+      "kruskalPorEscenario": {
+        "H": 4.513076011260925,
+        "gl": 2,
+        "p": 0.10471237160912394
+      },
+      "porEnfoque": {
+        "jasmine": {
+          "detectados": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            12
+          ],
+          "logica": 6,
+          "interfaz": 2,
+          "porcentaje": 66.66666666666667
+        },
+        "sinCodigo": {
+          "detectados": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "logica": 6,
+          "interfaz": 6,
+          "porcentaje": 100
+        },
+        "selenium": {
+          "detectados": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "logica": 6,
+          "interfaz": 6,
+          "porcentaje": 100
+        }
+      },
+      "falsosPositivos": {
+        "jasmine": [],
+        "sinCodigo": [],
+        "selenium": []
+      }
+    },
+    "correlaciones": {
+      "esfuerzoVsDeteccion": {
+        "pearson": {
+          "r": 0.28630295430301483,
+          "n": 36,
+          "p": 0.09048658793689013
+        },
+        "spearman": {
+          "r": 0.29290723391207446,
+          "n": 36,
+          "p": 0.08297614627559824
+        }
+      },
+      "tiempoVsDeteccion": {
+        "spearman": {
+          "r": 0.2976082730123155,
+          "n": 36,
+          "p": 0.07793080262845598
+        }
+      }
+    }
+  },
+  "roi": {
+    "jasmine": {
+      "desarrollo": 20.166666666666664,
+      "mantenimientoMes": 0,
+      "licenciaMes": 0,
+      "beneficioMes": 160,
+      "meses": [
+        {
+          "mes": 1,
+          "costo": 20.166666666666664,
+          "beneficio": 160,
+          "roi": 6.933884297520662
+        },
+        {
+          "mes": 2,
+          "costo": 20.166666666666664,
+          "beneficio": 320,
+          "roi": 14.867768595041323
+        },
+        {
+          "mes": 3,
+          "costo": 20.166666666666664,
+          "beneficio": 480,
+          "roi": 22.801652892561986
+        },
+        {
+          "mes": 4,
+          "costo": 20.166666666666664,
+          "beneficio": 640,
+          "roi": 30.73553719008265
+        },
+        {
+          "mes": 5,
+          "costo": 20.166666666666664,
+          "beneficio": 800,
+          "roi": 38.66942148760331
+        },
+        {
+          "mes": 6,
+          "costo": 20.166666666666664,
+          "beneficio": 960,
+          "roi": 46.60330578512397
+        }
+      ],
+      "roi6": 46.60330578512397,
+      "equilibrio": 1
+    },
+    "sinCodigo": {
+      "desarrollo": 48.5,
+      "mantenimientoMes": 4.166666666666667,
+      "licenciaMes": 200,
+      "beneficioMes": 240,
+      "meses": [
+        {
+          "mes": 1,
+          "costo": 252.66666666666666,
+          "beneficio": 240,
+          "roi": -0.050131926121371996
+        },
+        {
+          "mes": 2,
+          "costo": 456.8333333333333,
+          "beneficio": 480,
+          "roi": 0.050711419190076656
+        },
+        {
+          "mes": 3,
+          "costo": 661,
+          "beneficio": 720,
+          "roi": 0.08925869894099848
+        },
+        {
+          "mes": 4,
+          "costo": 865.1666666666666,
+          "beneficio": 960,
+          "roi": 0.10961279136967834
+        },
+        {
+          "mes": 5,
+          "costo": 1069.3333333333333,
+          "beneficio": 1200,
+          "roi": 0.1221945137157108
+        },
+        {
+          "mes": 6,
+          "costo": 1273.5,
+          "beneficio": 1440,
+          "roi": 0.13074204946996468
+        }
+      ],
+      "roi6": 0.13074204946996468,
+      "equilibrio": 2
+    },
+    "selenium": {
+      "desarrollo": 102.50000000000003,
+      "mantenimientoMes": 10.833333333333332,
+      "licenciaMes": 0,
+      "beneficioMes": 240,
+      "meses": [
+        {
+          "mes": 1,
+          "costo": 113.33333333333336,
+          "beneficio": 240,
+          "roi": 1.117647058823529
+        },
+        {
+          "mes": 2,
+          "costo": 124.16666666666669,
+          "beneficio": 480,
+          "roi": 2.865771812080536
+        },
+        {
+          "mes": 3,
+          "costo": 135.00000000000003,
+          "beneficio": 720,
+          "roi": 4.333333333333332
+        },
+        {
+          "mes": 4,
+          "costo": 145.83333333333337,
+          "beneficio": 960,
+          "roi": 5.582857142857141
+        },
+        {
+          "mes": 5,
+          "costo": 156.6666666666667,
+          "beneficio": 1200,
+          "roi": 6.659574468085104
+        },
+        {
+          "mes": 6,
+          "costo": 167.50000000000006,
+          "beneficio": 1440,
+          "roi": 7.597014925373132
+        }
+      ],
+      "roi6": 7.597014925373132,
+      "equilibrio": 1
+    }
+  },
+  "roiSensibilidad": [
+    {
+      "licencia": 0,
+      "roi6": 18.591836734693878
+    },
+    {
+      "licencia": 100,
+      "roi6": 1.1380846325167038
+    },
+    {
+      "licencia": 200,
+      "roi6": 0.13074204946996468
+    },
+    {
+      "licencia": 400,
+      "roi6": -0.4178289872650091
+    }
+  ],
+  "supuestos": {
+    "_nota": "Supuestos del modelo de esfuerzo y ROI. No son mediciones: se pueden cambiar y el análisis se recalcula.",
+    "tarifaHoraUSD": 10,
+    "minutosPorLinea": {
+      "jasmine": 3,
+      "selenium": 5
+    },
+    "minutosPorPasoSinCodigo": 2,
+    "minutosPorObjetoRepositorio": 5,
+    "minutosPorLocalizadorAReparar": 10,
+    "minutosManualesPorEscenario": 3,
+    "ejecucionesRegresionPorMes": 20,
+    "cambiosDeInterfazPorMes": 1,
+    "defectosNuevosPorMes": 4,
+    "horasAhorradasPorDefectoDetectado": 3,
+    "licenciaSinCodigoUSDMes": 200,
+    "rangoLicenciaSinCodigo": [
+      0,
+      100,
+      200,
+      400
+    ],
+    "_fuenteTasas": "Tasas de autoría supuestas (incluyen diseño, depuración y revisión), no medidas."
+  },
+  "defectos": {
+    "1": {
+      "tipo": "lógica",
+      "descripcion": "Descuento de estudiante de 10 % en lugar de 20 %"
+    },
+    "2": {
+      "tipo": "lógica",
+      "descripcion": "Recargo de crédito de 0,05 en lugar de 0,50"
+    },
+    "3": {
+      "tipo": "lógica",
+      "descripcion": "Permite que un menor compre fuera de taquilla"
+    },
+    "4": {
+      "tipo": "lógica",
+      "descripcion": "Factor de clase Ejecutivo de 1,4 en lugar de 1,5"
+    },
+    "5": {
+      "tipo": "lógica",
+      "descripcion": "Con 5 boletos solo cobra 4"
+    },
+    "6": {
+      "tipo": "lógica",
+      "descripcion": "Trunca en lugar de redondear los centavos"
+    },
+    "7": {
+      "tipo": "interfaz",
+      "descripcion": "El total se muestra sin dos decimales"
+    },
+    "8": {
+      "tipo": "interfaz",
+      "descripcion": "El botón Comprar queda deshabilitado"
+    },
+    "9": {
+      "tipo": "interfaz",
+      "descripcion": "Falta el destino Manta en la lista"
+    },
+    "10": {
+      "tipo": "interfaz",
+      "descripcion": "El mensaje de error no se muestra"
+    },
+    "11": {
+      "tipo": "interfaz",
+      "descripcion": "Al cambiar un dato se mantiene el total anterior"
+    },
+    "12": {
+      "tipo": "interfaz",
+      "descripcion": "La confirmación indica un boleto de más"
+    }
+  }
+}

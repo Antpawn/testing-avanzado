@@ -1,0 +1,2216 @@
+{
+  "fecha": "2026-12-12T22:23:35.423Z",
+  "semilla": null,
+  "resultados": [
+    {
+      "nombre": "Búsqueda binaria (sintaxis Jasmine) › encuentra el elemento central",
+      "estado": "aprobada",
+      "duracionMs": 0.515228,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/01_compatibilidad.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Búsqueda binaria (sintaxis Jasmine) › encuentra los extremos",
+      "estado": "aprobada",
+      "duracionMs": 0.109036,
+      "afirmaciones": 2,
+      "error": null,
+      "archivo": "pruebas/hibrido/01_compatibilidad.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Búsqueda binaria (sintaxis Jasmine) › devuelve -1 si no existe",
+      "estado": "aprobada",
+      "duracionMs": 0.058103,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/01_compatibilidad.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Búsqueda binaria (sintaxis Jasmine) › rechaza una lista que no es arreglo",
+      "estado": "aprobada",
+      "duracionMs": 0.092705,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/01_compatibilidad.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Búsqueda binaria (sintaxis Jasmine) › rechaza NaN",
+      "estado": "aprobada",
+      "duracionMs": 0.052591,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/01_compatibilidad.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías personalizados en pagos › reintenta ante un tiempo agotado con una secuencia de respuestas",
+      "estado": "aprobada",
+      "duracionMs": 0.578082,
+      "afirmaciones": 2,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías personalizados en pagos › usa la misma clave de idempotencia en todos los reintentos",
+      "estado": "aprobada",
+      "duracionMs": 0.314808,
+      "afirmaciones": 3,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías personalizados en pagos › responde según los argumentos con reglas \"cuando\" y comparadores",
+      "estado": "aprobada",
+      "duracionMs": 0.250379,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías personalizados en pagos › un mock estricto detecta llamadas no esperadas (efectivo no debe ir a la pasarela)",
+      "estado": "aprobada",
+      "duracionMs": 0.197876,
+      "afirmaciones": 3,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías personalizados en pagos › no reintenta errores que no son temporales",
+      "estado": "aprobada",
+      "duracionMs": 0.113259,
+      "afirmaciones": 2,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías sobre módulos reales (spyOn) en la venta › calcula la tarifa antes de cobrar y cobra el total calculado",
+      "estado": "aprobada",
+      "duracionMs": 0.668462,
+      "afirmaciones": 2,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías sobre módulos reales (spyOn) en la venta › el espía se restaura solo al terminar la prueba anterior",
+      "estado": "aprobada",
+      "duracionMs": 0.024735,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Espías sobre módulos reales (spyOn) en la venta › una venta rechazada no reserva asientos",
+      "estado": "aprobada",
+      "duracionMs": 0.081934,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/02_espias.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([], -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.22184,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([-2.75], 1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.026096,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([582308,1000000], 0)",
+      "estado": "aprobada",
+      "duracionMs": 0.013852,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([-1000000,-1000000,-2.75,-2.75,-1,-1,..., -1)",
+      "estado": "aprobada",
+      "duracionMs": 0.009132,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([-1000000,-1000000,-1000000,-1000000,..., 1)",
+      "estado": "aprobada",
+      "duracionMs": 0.008375,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([], 0.5)",
+      "estado": "aprobada",
+      "duracionMs": 0.008589,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([-2.75], -2.75)",
+      "estado": "aprobada",
+      "duracionMs": 0.008625,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › válido: busquedaBinaria([582308,1000000], -886018)",
+      "estado": "aprobada",
+      "duracionMs": 0.007647,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria(undefined, -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.097517,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria(null, -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.015797,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria(\"a,b\", -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.01012,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria(42, -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.008421,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria({}, -1000000)",
+      "estado": "aprobada",
+      "duracionMs": 0.007879,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], undefined)",
+      "estado": "aprobada",
+      "duracionMs": 0.00859,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], null)",
+      "estado": "aprobada",
+      "duracionMs": 0.007666,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], \"3\")",
+      "estado": "aprobada",
+      "duracionMs": 0.007926,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], null)",
+      "estado": "aprobada",
+      "duracionMs": 0.008235,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], null)",
+      "estado": "aprobada",
+      "duracionMs": 0.008952,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: busqueda.busquedaBinaria › inválido: busquedaBinaria([], null)",
+      "estado": "aprobada",
+      "duracionMs": 0.00902,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.038295,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Estudiante\",\"destino...)",
+      "estado": "aprobada",
+      "duracionMs": 0.010095,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"TerceraEdad\",\"destin...)",
+      "estado": "aprobada",
+      "duracionMs": 0.009671,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Discapacidad\",\"desti...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007737,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Menor\",\"destino\":\"Qu...)",
+      "estado": "aprobada",
+      "duracionMs": 0.014811,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"G...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008281,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"C...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008434,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"L...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008549,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"M...)",
+      "estado": "aprobada",
+      "duracionMs": 0.011317,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.009997,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008809,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006351,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.009692,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.014261,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.009433,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007589,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007052,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007713,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007364,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007221,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006927,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006821,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › válido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007409,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal(undefined)",
+      "estado": "aprobada",
+      "duracionMs": 0.009409,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal(null)",
+      "estado": "aprobada",
+      "duracionMs": 0.007752,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal(\"texto\")",
+      "estado": "aprobada",
+      "duracionMs": 0.007316,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"destino\":\"Quito\",\"metodoPago\":\"Tarj...)",
+      "estado": "aprobada",
+      "duracionMs": 0.00819,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":null,\"destino\":\"Quito...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007862,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"NoExiste\",\"destino\":...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007863,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"\",\"destino\":\"Quito\",...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006177,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"metodoPago\"...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007981,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":nu...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008574,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"N...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008492,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"\"...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007734,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007816,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008695,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007693,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007389,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006364,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.009097,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.008633,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007458,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007708,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007541,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007583,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007401,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.00756,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.006185,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007671,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007598,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.00896,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007498,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: tarifas.calcularTotal › inválido: calcularTotal({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q...)",
+      "estado": "aprobada",
+      "duracionMs": 0.007775,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › válido: asignarAsientos([], 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.11508,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › válido: asignarAsientos([40], 2, \"SemiCama\")",
+      "estado": "aprobada",
+      "duracionMs": 0.06812,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › válido: asignarAsientos([2,40], 39, \"Ejecutivo\")",
+      "estado": "aprobada",
+      "duracionMs": 0.060129,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › válido: asignarAsientos([1,2,20,39,40], 40, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.030703,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › válido: asignarAsientos([1,2,20,39,40], 20, \"SemiCama\")",
+      "estado": "aprobada",
+      "duracionMs": 0.120586,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos(undefined, 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.01427,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos(null, 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.519605,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos(\"a,b\", 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.020501,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos(42, 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.006044,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos({}, 1, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.00624,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], undefined, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.008186,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], null, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005626,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 2.5, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005726,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], \"1\", \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005078,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], null, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005523,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 0, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005194,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 41, \"Normal\")",
+      "estado": "aprobada",
+      "duracionMs": 0.010655,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 1, null)",
+      "estado": "aprobada",
+      "duracionMs": 0.006025,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 1, \"NoExiste\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005304,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: reservas.asignarAsientos › inválido: asignarAsientos([], 1, \"\")",
+      "estado": "aprobada",
+      "duracionMs": 0.005144,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.230185,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"ñandú áé\",\"monto\":0.01,\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.030712,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"xxxxxxxxxxxxxxxxxxxxxxxx..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.013617,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":1000000,\"meto..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.010001,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":1,\"metodo\":\"T..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007194,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.5,\"metodo\":..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007606,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":759909,\"metod..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008258,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.033617,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007933,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008596,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › válido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007506,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago(undefined, {})",
+      "estado": "fallida",
+      "duracionMs": 0.13479,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: TypeError: Cannot destructure property 'idCompra' of 'undefined' as it is undefined. cumpla lanzar ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago(null, {})",
+      "estado": "fallida",
+      "duracionMs": 0.046035,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: TypeError: Cannot destructure property 'idCompra' of 'object null' as it is null. cumpla lanzar ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago(\"texto\", {})",
+      "estado": "aprobada",
+      "duracionMs": 0.013566,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"monto\":0.01,\"metodo\":\"TarjetaCredito\"}, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008531,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":null,\"monto\":0.01,\"metodo..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007417,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":42,\"monto\":0.01,\"metodo\":..., {})",
+      "estado": "fallida",
+      "duracionMs": 0.012432,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: null cumpla lanzar ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":{},\"monto\":0.01,\"metodo\":..., {})",
+      "estado": "fallida",
+      "duracionMs": 0.010573,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: null cumpla lanzar ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"\",\"monto\":0.01,\"metodo\":..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007178,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"metodo\":\"TarjetaCred..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008181,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":null,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007065,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":\"3\",\"metodo\":..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007276,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":null,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008919,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":null,\"metodo\"..., {})",
+      "estado": "fallida",
+      "duracionMs": 0.009667,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: null cumpla lanzar ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":null,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.00703,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":-0.99,\"metodo..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.00728,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01}, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008297,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007347,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007224,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: pagos.procesarPago › inválido: procesarPago({\"idCompra\":\"a\",\"monto\":0.01,\"metodo\"..., {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007348,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.077159,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Estudiante\",\"destino..., [40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.022469,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"TerceraEdad\",\"destin..., [2,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.019987,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Discapacidad\",\"desti..., [1,2,20,39,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.017037,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Menor\",\"destino\":\"Qu..., [1,2,20,39], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.011568,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"G..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.014106,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"C..., [40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.014109,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"L..., [2,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.018999,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"M..., [1,2,20,39,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.019712,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.050692,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.015762,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.02081,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [2,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.014099,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.018842,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.015926,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.011855,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.012135,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [2,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.013324,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.013129,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.017285,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.0125,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.013634,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [2,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.014492,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39,40], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.014716,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › válido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [1,2,20,39], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.018522,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender(undefined, [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008596,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender(null, [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007398,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender(\"texto\", [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007526,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"destino\":\"Quito\",\"metodoPago\":\"Tarj..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007152,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":null,\"destino\":\"Quito..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007002,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"NoExiste\",\"destino\":..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007204,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"\",\"destino\":\"Quito\",..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.00713,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"metodoPago\"..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007161,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":nu..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006703,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"N..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.0065,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"\"..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006937,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.00671,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006933,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006869,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.009453,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006496,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006824,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006678,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.0071,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.183817,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.009355,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007838,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007276,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006977,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007016,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007298,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006572,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.00654,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007249,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007143,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.016873,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.011074,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "fallida",
+      "duracionMs": 0.021276,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: null cumpla lanzar RangeError/TypeError/ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "fallida",
+      "duracionMs": 0.01464,
+      "afirmaciones": 1,
+      "error": "ErrorAfirmacion: null cumpla lanzar RangeError/TypeError/ErrorPago",
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., [], {})",
+      "estado": "aprobada",
+      "duracionMs": 0.011836,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., undefined, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.009005,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., null, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.007252,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., \"a,b\", {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006714,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., 42, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.008577,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Generadas por tipos: venta.vender › inválido: vender({\"tipoPasajero\":\"Adulto\",\"destino\":\"Q..., {}, {})",
+      "estado": "aprobada",
+      "duracionMs": 0.006786,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/03_generadas.prueba.js",
+      "meta": {
+        "generada": true
+      }
+    },
+    {
+      "nombre": "Integración automática › descubre el grafo de dependencias (reservas→busqueda, venta→tarifas, venta→reservas, venta→pagos)",
+      "estado": "aprobada",
+      "duracionMs": 0.073113,
+      "afirmaciones": 2,
+      "error": null,
+      "archivo": "pruebas/hibrido/04_integracion.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Integración automática › reservas.asignarAsientos cumple los contratos de busqueda en 5 casos generados",
+      "estado": "aprobada",
+      "duracionMs": 1.181483,
+      "afirmaciones": 9,
+      "error": null,
+      "archivo": "pruebas/hibrido/04_integracion.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Integración automática › venta.vender cumple los contratos de tarifas, reservas, pagos en 23 casos generados",
+      "estado": "aprobada",
+      "duracionMs": 3.127624,
+      "afirmaciones": 47,
+      "error": null,
+      "archivo": "pruebas/hibrido/04_integracion.prueba.js",
+      "meta": {}
+    },
+    {
+      "nombre": "Integración automática › ejercita todas las interfaces descubiertas",
+      "estado": "aprobada",
+      "duracionMs": 0.120896,
+      "afirmaciones": 1,
+      "error": null,
+      "archivo": "pruebas/hibrido/04_integracion.prueba.js",
+      "meta": {}
+    }
+  ]
+}

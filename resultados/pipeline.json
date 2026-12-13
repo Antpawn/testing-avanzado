@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-12T23:11:22.726Z",
+  "segundos": 55.574,
+  "etapas": [
+    {
+      "etapa": "Análisis estático",
+      "herramienta": "ESLint + SonarJS",
+      "estado": "aprobada",
+      "segundos": 1.941,
+      "puerta": "0 errores",
+      "metricas": {
+        "errores": 0,
+        "advertencias": 20,
+        "advertenciasEnProduccion": 4,
+        "reglas": [
+          "complexity",
+          "sonarjs/cognitive-complexity"
+        ],
+        "sonarqube": "no configurado (opcional: ver docs/SonarQube.md)"
+      }
+    },
+    {
+      "etapa": "Unitarias + cobertura",
+      "herramienta": "Jasmine + Istanbul (nyc)",
+      "estado": "aprobada",
+      "segundos": 0.603,
+      "puerta": "sin fallas, líneas ≥ 90 %, ramas ≥ 85 %",
+      "metricas": {
+        "pruebas": 77,
+        "fallidas": 0,
+        "lineas": 98.93,
+        "ramas": 98,
+        "funciones": 100,
+        "sentencias": 99.18
+      }
+    },
+    {
+      "etapa": "Framework híbrido",
+      "herramienta": "Hibrido (propio)",
+      "estado": "aprobada",
+      "segundos": 0.06,
+      "puerta": "0 pruebas fallidas",
+      "metricas": {
+        "pruebas": 204,
+        "generadas": 187,
+        "fallidas": 0
+      }
+    },
+    {
+      "etapa": "Mutación",
+      "herramienta": "Stryker",
+      "estado": "aprobada",
+      "segundos": 30.582,
+      "puerta": "puntaje de mutación ≥ 80 %",
+      "metricas": {
+        "puntaje": 98.69281045751634,
+        "eliminados": 262,
+        "tiempoAgotado": 40,
+        "sobrevivientes": 4,
+        "sinCobertura": 0,
+        "total": 306
+      }
+    },
+    {
+      "etapa": "Combinatorias",
+      "herramienta": "IPOG (ACTS) + modelo predictivo",
+      "estado": "aprobada",
+      "segundos": 0.79,
+      "puerta": "100 % de pares válidos cubiertos",
+      "metricas": {
+        "casos": 37,
+        "cobertura": 100,
+        "apfdRiesgo": 0.8551051051051051,
+        "apfdAprendido": 0.7207207207207207,
+        "apfdAleatorio": 0.6372822822822822
+      }
+    },
+    {
+      "etapa": "Sin código",
+      "herramienta": "Ejecutor de escenarios (enfoque TestCraft)",
+      "estado": "aprobada",
+      "segundos": 2.972,
+      "puerta": "todos los escenarios aprobados",
+      "metricas": {
+        "escenarios": 12,
+        "aprobados": 12
+      }
+    },
+    {
+      "etapa": "Métricas avanzadas",
+      "herramienta": "metricas.js",
+      "estado": "aprobada",
+      "segundos": 7.912,
+      "puerta": "0 pruebas inestables fuera de la demostración",
+      "metricas": {
+        "inestablesDetectadas": 3,
+        "inestablesReales": 0,
+        "ccMedia": 1.2077922077922079,
+        "suiteMs": 76.35397066666668,
+        "correlacionCoberturaDefectos": 0.936792431884774
+      }
+    },
+    {
+      "etapa": "Confiabilidad",
+      "herramienta": "Modelo integrado (Goel-Okumoto + Musa-Okumoto + complejidad)",
+      "estado": "aprobada",
+      "segundos": 10.68,
+      "puerta": "R(100 ventas) ≥ 0,50",
+      "metricas": {
+        "confiabilidad100Ventas": 0.7066227336272135,
+        "ventasEntreFallas": 287.9700196200159
+      }
+    },
+    {
+      "etapa": "Dashboard",
+      "herramienta": "Chart.js",
+      "estado": "aprobada",
+      "segundos": 0.034,
+      "puerta": "datos generados",
+      "metricas": {
+        "archivo": "dashboard/index.html"
+      }
+    }
+  ]
+}

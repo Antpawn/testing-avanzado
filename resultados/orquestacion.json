@@ -1,0 +1,342 @@
+{
+  "t": 2,
+  "casos": 37,
+  "cobertura": {
+    "cubiertas": 263,
+    "total": 263,
+    "porcentaje": 100,
+    "todosValidos": true
+  },
+  "casosT3": 188,
+  "casosPICT": 36,
+  "validas": 1965,
+  "apfdMedio": {
+    "generado": 0.6441441441441441,
+    "aleatorio": 0.6372822822822822,
+    "riesgo": 0.8551051051051051,
+    "aprendido": 0.7207207207207207,
+    "combinado": 0.795045045045045
+  },
+  "factoresAprendidos": [
+    {
+      "factor": "metodoPago=TarjetaCredito",
+      "peso": 0.5891420582337423
+    },
+    {
+      "factor": "destino=Manta&metodoPago=TarjetaCredito",
+      "peso": 0.3078216033236579
+    },
+    {
+      "factor": "metodoPago=TarjetaCredito&clase=Ejecutivo",
+      "peso": 0.28099195401407867
+    },
+    {
+      "factor": "metodoPago=TarjetaCredito&boletos=3",
+      "peso": 0.2567640554561946
+    },
+    {
+      "factor": "tipoPasajero=Adulto&metodoPago=TarjetaCredito",
+      "peso": 0.2430482205111846
+    },
+    {
+      "factor": "metodoPago=TarjetaCredito&clase=SemiCama",
+      "peso": 0.23471745716917997
+    },
+    {
+      "factor": "metodoPago=TarjetaCredito&boletos=1",
+      "peso": 0.21839947808966306
+    },
+    {
+      "factor": "tipoPasajero=Estudiante&metodoPago=TarjetaCredito",
+      "peso": 0.21756539599276678
+    },
+    {
+      "factor": "canal=Taquilla&clase=Ejecutivo",
+      "peso": 0.2037165452642935
+    },
+    {
+      "factor": "metodoPago=TarjetaCredito&canal=AppIOS",
+      "peso": 0.20129293442465743
+    }
+  ],
+  "versiones": [
+    {
+      "version": "v1.1",
+      "fallasSembradas": 2,
+      "alfa": 1,
+      "aleatorio": 0.7396621621621623,
+      "generado": {
+        "apfd": 0.5135135135135135,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "riesgo": {
+        "apfd": 0.8918918918918919,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "aprendido": null,
+      "combinado": {
+        "apfd": 0.8918918918918919,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "detectadasT3": 2,
+      "noDetectadas": [],
+      "fallidos": 6
+    },
+    {
+      "version": "v1.2",
+      "fallasSembradas": 2,
+      "alfa": 0.7533333333333333,
+      "aleatorio": 0.5912837837837837,
+      "generado": {
+        "apfd": 0.7297297297297297,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "riesgo": {
+        "apfd": 0.6891891891891891,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "aprendido": {
+        "apfd": 0.527027027027027,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "combinado": {
+        "apfd": 0.6216216216216216,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "detectadasT3": 2,
+      "noDetectadas": [],
+      "fallidos": 3
+    },
+    {
+      "version": "v1.3",
+      "fallasSembradas": 3,
+      "alfa": 0.5066666666666666,
+      "aleatorio": 0.7039639639639642,
+      "generado": {
+        "apfd": 0.7432432432432432,
+        "detectadas": 3,
+        "alCuarto": 2
+      },
+      "riesgo": {
+        "apfd": 0.8063063063063063,
+        "detectadas": 3,
+        "alCuarto": 2
+      },
+      "aprendido": {
+        "apfd": 0.6171171171171171,
+        "detectadas": 3,
+        "alCuarto": 1
+      },
+      "combinado": {
+        "apfd": 0.6891891891891891,
+        "detectadas": 3,
+        "alCuarto": 1
+      },
+      "detectadasT3": 3,
+      "noDetectadas": [],
+      "fallidos": 7
+    },
+    {
+      "version": "v1.4",
+      "fallasSembradas": 2,
+      "alfa": 0.26,
+      "aleatorio": 0.6716216216216213,
+      "generado": {
+        "apfd": 0.8243243243243242,
+        "detectadas": 1,
+        "alCuarto": 1
+      },
+      "riesgo": {
+        "apfd": 0.9864864864864865,
+        "detectadas": 1,
+        "alCuarto": 1
+      },
+      "aprendido": {
+        "apfd": 0.9864864864864865,
+        "detectadas": 1,
+        "alCuarto": 1
+      },
+      "combinado": {
+        "apfd": 0.9864864864864865,
+        "detectadas": 1,
+        "alCuarto": 1
+      },
+      "detectadasT3": 2,
+      "noDetectadas": [
+        "Transferencia desde iOS duplica el cobro de 5 boletos"
+      ],
+      "fallidos": 2
+    },
+    {
+      "version": "v1.5",
+      "fallasSembradas": 3,
+      "alfa": 0.2,
+      "aleatorio": 0.628783783783784,
+      "generado": {
+        "apfd": 0.7027027027027027,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "riesgo": {
+        "apfd": 0.9459459459459459,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "aprendido": {
+        "apfd": 0.8918918918918919,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "combinado": {
+        "apfd": 0.9189189189189189,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "detectadasT3": 3,
+      "noDetectadas": [
+        "Billetera móvil en iOS falla con 3 boletos"
+      ],
+      "fallidos": 4
+    },
+    {
+      "version": "v1.6",
+      "fallasSembradas": 3,
+      "alfa": 0.2,
+      "aleatorio": 0.4883783783783779,
+      "generado": {
+        "apfd": 0.3513513513513513,
+        "detectadas": 2,
+        "alCuarto": 0
+      },
+      "riesgo": {
+        "apfd": 0.8108108108108107,
+        "detectadas": 2,
+        "alCuarto": 2
+      },
+      "aprendido": {
+        "apfd": 0.581081081081081,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "combinado": {
+        "apfd": 0.6621621621621622,
+        "detectadas": 2,
+        "alCuarto": 1
+      },
+      "detectadasT3": 3,
+      "noDetectadas": [
+        "Débito en app Android SemiCama sin factor de clase"
+      ],
+      "fallidos": 2
+    }
+  ],
+  "casosSiguiente": [
+    {
+      "tipoPasajero": "Estudiante",
+      "destino": "Manta",
+      "metodoPago": "TarjetaCredito",
+      "canal": "AppIOS",
+      "clase": "SemiCama",
+      "boletos": 1,
+      "riesgo": 0.6714977979009457,
+      "probFalla": 0.8436065483820714
+    },
+    {
+      "tipoPasajero": "Estudiante",
+      "destino": "Guayaquil",
+      "metodoPago": "TarjetaCredito",
+      "canal": "WebFirefox",
+      "clase": "Ejecutivo",
+      "boletos": 1,
+      "riesgo": 0.6077915683927488,
+      "probFalla": 0.8531929336480336
+    },
+    {
+      "tipoPasajero": "Adulto",
+      "destino": "Quito",
+      "metodoPago": "TarjetaCredito",
+      "canal": "Taquilla",
+      "clase": "Ejecutivo",
+      "boletos": 3,
+      "riesgo": 0.539838256917339,
+      "probFalla": 0.7671734323485937
+    },
+    {
+      "tipoPasajero": "TerceraEdad",
+      "destino": "Cuenca",
+      "metodoPago": "TarjetaCredito",
+      "canal": "Taquilla",
+      "clase": "Ejecutivo",
+      "boletos": 1,
+      "riesgo": 0.6077915683927488,
+      "probFalla": 0.7428941123283244
+    },
+    {
+      "tipoPasajero": "Adulto",
+      "destino": "Manta",
+      "metodoPago": "TarjetaCredito",
+      "canal": "WebChrome",
+      "clase": "Normal",
+      "boletos": 3,
+      "riesgo": 0.5027728142943882,
+      "probFalla": 0.7620097916753575
+    },
+    {
+      "tipoPasajero": "Adulto",
+      "destino": "Quito",
+      "metodoPago": "TarjetaCredito",
+      "canal": "AppAndroid",
+      "clase": "SemiCama",
+      "boletos": 5,
+      "riesgo": 0.573814912655044,
+      "probFalla": 0.7432186548883365
+    },
+    {
+      "tipoPasajero": "Adulto",
+      "destino": "Manta",
+      "metodoPago": "TarjetaCredito",
+      "canal": "AppAndroid",
+      "clase": "Normal",
+      "boletos": 3,
+      "riesgo": 0.5382938634747161,
+      "probFalla": 0.7465117466711588
+    },
+    {
+      "tipoPasajero": "Discapacidad",
+      "destino": "Loja",
+      "metodoPago": "TarjetaCredito",
+      "canal": "WebChrome",
+      "clase": "SemiCama",
+      "boletos": 1,
+      "riesgo": 0.573814912655044,
+      "probFalla": 0.6227225753970306
+    },
+    {
+      "tipoPasajero": "TerceraEdad",
+      "destino": "Cuenca",
+      "metodoPago": "TarjetaCredito",
+      "canal": "AppIOS",
+      "clase": "Normal",
+      "boletos": 1,
+      "riesgo": 0.641768224130454,
+      "probFalla": 0.5552207136936109
+    },
+    {
+      "tipoPasajero": "Discapacidad",
+      "destino": "Quito",
+      "metodoPago": "BilleteraMovil",
+      "canal": "AppIOS",
+      "clase": "Ejecutivo",
+      "boletos": 1,
+      "riesgo": 0.5382323104519041,
+      "probFalla": 0.5742652004913987
+    }
+  ]
+}
