@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "testRunner": "jasmine",
+  "jasmineConfigFile": "spec/support/jasmine.json",
+  "mutate": ["src/**/*.js"],
+  "coverageAnalysis": "perTest",
+  "disableBail": true,
+  "reporters": ["clear-text", "html", "json", "progress"],
+  "htmlReporter": { "fileName": "resultados/mutacion/index.html" },
+  "jsonReporter": { "fileName": "resultados/mutacion/mutacion.json" },
+  "thresholds": { "high": 85, "low": 70, "break": 70 },
+  "concurrency": 2,
+  "tempDirName": ".stryker-tmp"
+}
