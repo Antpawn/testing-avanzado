@@ -1,0 +1,14 @@
+{
+  "consumidor": "reservas",
+  "proveedor": "busqueda.busquedaBinaria",
+  "version": "1.0.0",
+  "interacciones": [
+    { "descripcion": "asiento ocupado en lista ordenada", "solicitud": [[1, 2, 5], 2], "respuesta": { "cuerpo": { "tipo": "entero", "min": 0, "ejemplo": 1 } } },
+    { "descripcion": "asiento libre", "solicitud": [[1, 2, 5], 3], "respuesta": { "cuerpo": -1 } },
+    { "descripcion": "asiento libre", "solicitud": [[1, 2, 5], 4], "respuesta": { "cuerpo": -1 } },
+    { "descripcion": "ocupado al final", "solicitud": [[1, 2, 5], 5], "respuesta": { "cuerpo": { "tipo": "entero", "min": 0, "ejemplo": 2 } } },
+    { "descripcion": "ocupado al inicio", "solicitud": [[1, 2, 5], 1], "respuesta": { "cuerpo": { "tipo": "entero", "min": 0, "ejemplo": 0 } } },
+    { "descripcion": "bus vacío", "solicitud": [[], 1], "respuesta": { "cuerpo": -1 } },
+    { "descripcion": "entrada inválida", "solicitud": ["1,2", 1], "respuesta": { "error": { "nombre": "TypeError" } } }
+  ]
+}

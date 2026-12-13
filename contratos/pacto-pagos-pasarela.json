@@ -1,0 +1,16 @@
+{
+  "consumidor": "pagos",
+  "proveedor": "pasarela.autorizar",
+  "version": "1.0.0",
+  "interacciones": [
+    { "descripcion": "tarjeta de débito aprobada",
+      "solicitud": [{ "monto": 10, "metodo": "TarjetaDebito", "claveIdempotencia": "compra-P1" }],
+      "respuesta": { "cuerpo": { "campos": { "estado": { "enum": ["aprobado"] }, "id": { "tipo": "texto", "patron": "^TX-", "ejemplo": "TX-001" } } } } },
+    { "descripcion": "fondos insuficientes",
+      "solicitud": [{ "monto": 9999, "metodo": "TarjetaCredito", "claveIdempotencia": "compra-P2" }],
+      "respuesta": { "cuerpo": { "campos": { "estado": { "enum": ["rechazado"] }, "id": { "tipo": "texto", "ejemplo": "TX-002" } } } } },
+    { "descripcion": "pasarela lenta",
+      "solicitud": [{ "monto": 1, "metodo": "Transferencia", "claveIdempotencia": "compra-P3" }],
+      "respuesta": { "error": { "codigo": "TIEMPO_AGOTADO", "mensaje": "timeout" } } }
+  ]
+}
